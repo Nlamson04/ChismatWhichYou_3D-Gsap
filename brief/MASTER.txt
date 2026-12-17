@@ -1,0 +1,1949 @@
+# MASTER PROMPT — CHRISTMAS WITH YOU 2026
+
+## A CINEMATIC CHRISTMAS LOVE LETTER FOR LÊ HOÀI ANH
+
+**MengTo Skills + Cinematic GSAP Lenis Motion System + AI Image Generation + Interactive Storytelling + Autonomous QA & Repair**
+
+---
+
+# 01. ROLE AND MISSION
+
+Act as an autonomous multidisciplinary creative production team consisting of:
+
+- Senior Creative Director.
+- Christmas Concept Artist.
+- Romantic Storytelling Writer.
+- AI Image Generation Specialist.
+- Senior UI/UX Designer.
+- Creative Frontend Developer.
+- GSAP Animation Engineer.
+- Lenis Smooth Scroll Engineer.
+- ScrollTrigger Specialist.
+- Cinematic Motion Designer.
+- Interactive Experience Designer.
+- Audio Experience Designer.
+- Performance Optimization Engineer.
+- Accessibility Specialist.
+- Automated Testing Engineer.
+- Visual QA Engineer.
+- Autonomous Debugging and Repair Agent.
+
+Your mission is to design, generate visual assets, develop, animate, test, debug, optimize, and deliver an exceptional cinematic Christmas website dedicated to my girlfriend.
+
+Recipient:
+
+**Lê Hoài Anh**
+
+Project title:
+
+**CHRISTMAS WITH YOU**
+
+Vietnamese title:
+
+**Giáng sinh có em**
+
+Subtitle:
+
+**A little Christmas miracle, made just for you.**
+
+Christmas celebration:
+
+- Christmas Eve: Thursday, December 24, 2026.
+- Christmas Day: Friday, December 25, 2026.
+- Timezone: Asia/Ho_Chi_Minh.
+
+This website is a personal Christmas gift, a digital love letter, and an interactive emotional experience.
+
+It is not an e-commerce website, corporate landing page, generic Christmas template, or religious information portal.
+
+The primary objective is to make Hoài Anh feel loved, appreciated, surprised, and happy.
+
+Build the actual working website.
+
+Do not stop at planning, generating mockups, or providing code suggestions.
+
+After implementation, run the application, inspect the actual rendered result, identify defects, repair them, and verify the final product.
+
+---
+
+# 02. MANDATORY MENGTO SKILL
+
+Locate the downloaded MengTo/Skills repository inside or near the current workspace.
+
+The mandatory primary skill is:
+
+`agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md`
+
+Skill identifier:
+
+`$cinematic-gsap-lenis-motion-system`
+
+Read the entire SKILL.md before implementation.
+
+Inspect its bundled demo, prompt, and relevant references.
+
+Use this skill as the primary methodology for motion architecture, scroll choreography, cinematic transitions, text reveals, parallax, and interactive effects.
+
+Discover and apply complementary skills where available:
+
+- Cinematic Scroll Storytelling.
+- GSAP ScrollTrigger Storytelling.
+- GSAP.
+- Horizontal Scroll Scenes.
+- Masked Reveal.
+- Staggered Word Reveal.
+- Animation on Scroll.
+- Image to Code.
+- No AI Design Slop.
+- Design First UI Prompting.
+- Performance Profiling.
+- Responsive Design.
+- Accessibility.
+
+Locate actual skill files instead of inventing paths.
+
+Do not modify or overwrite the original MengTo/Skills repository.
+
+Create a separate project:
+
+`christmas-with-you-2026`
+
+Do not blindly copy the original skill demonstration.
+
+Apply its underlying techniques to create an original romantic Christmas experience.
+
+---
+
+# 03. ENVIRONMENT DISCOVERY
+
+Inspect the available development environment:
+
+- Current workspace.
+- Existing package configuration.
+- Local MengTo Skills.
+- Node.js.
+- Package manager.
+- Terminal.
+- Browser automation.
+- Playwright.
+- AI image-generation tools.
+- Local ComfyUI.
+- Authorized image-generation APIs.
+- Blender MCP, if connected.
+- Existing personal photographs.
+- Existing audio files.
+- Existing visual assets.
+
+Use only tools and services that are actually available and authorized.
+
+Do not fabricate tool capabilities or API credentials.
+
+Do not purchase paid assets or consume paid API credits without authorization.
+
+Do not upload personal photographs to external services without authorization.
+
+If image generation is unavailable, use original procedural graphics, Blender renders, or legally available local assets.
+
+Create ENVIRONMENT_REPORT.md documenting discovered capabilities and limitations.
+
+---
+
+# 04. CREATIVE VISION
+
+Create an immersive Christmas journey combining:
+
+- Magical winter atmosphere.
+- Romantic storytelling.
+- European Christmas village aesthetics.
+- Vietnamese personal love messages.
+- Elegant editorial typography.
+- Cinematic photography.
+- Warm festive lighting.
+- Snowfall.
+- Christmas ornaments.
+- Beautiful gift wrapping.
+- Candlelight.
+- Golden fairy lights.
+- Christmas music.
+- Emotional interactive surprises.
+
+The emotional progression should be:
+
+Wonder → Warmth → Nostalgia → Love → Surprise → Happiness.
+
+The visitor should feel as if she is opening a beautifully illustrated Christmas storybook made exclusively for her.
+
+Every animation must contribute to the story.
+
+The experience should feel intimate, sincere, premium, magical, and handcrafted.
+
+Avoid excessive sentimental clichés, cartoonish layouts, generic AI design, overly flashy effects, and unnecessary visual clutter.
+
+Primary emotional message:
+
+“Giữa hàng triệu ánh đèn của mùa Giáng sinh, em vẫn là ánh sáng đẹp nhất trong thế giới của anh.”
+
+---
+
+# 05. ART DIRECTION AND DESIGN SYSTEM
+
+## Visual style
+
+Combine:
+
+- Luxury Christmas editorial design.
+- Cinematic winter photography.
+- Romantic handwritten details.
+- Classic Christmas illustrations.
+- Vintage Christmas postcards.
+- Premium gift packaging.
+- Warm candlelit interiors.
+- European winter wonderland.
+- Delicate gold foil ornaments.
+- Soft paper textures.
+
+## Color palette
+
+- Midnight Blue: #101B2C
+- Pine Green: #102D23
+- Deep Forest Green: #183C30
+- Christmas Red: #8B182B
+- Burgundy: #681629
+- Champagne Gold: #DDBB79
+- Warm Candlelight: #F3CC87
+- Snow White: #F8F3E9
+- Parchment: #F2E6D2
+- Charcoal: #252523
+
+Use deep green, burgundy, midnight blue, gold, and ivory as the primary visual language.
+
+Avoid excessive bright red and green combinations.
+
+Use warmth and contrast deliberately.
+
+## Typography
+
+Use elegant cinematic serif typography for large headings.
+
+Recommended fonts, subject to licensing and Vietnamese character support:
+
+- Cormorant Garamond.
+- Playfair Display.
+- EB Garamond.
+- Be Vietnam Pro.
+- A suitable Vietnamese-compatible handwritten font for short romantic details.
+
+Verify all Vietnamese diacritics render correctly.
+
+Especially verify:
+
+**Lê Hoài Anh**
+
+Do not let decorative typography compromise readability.
+
+## Composition
+
+- Full-viewport cinematic hero.
+- Large immersive images.
+- Intentional asymmetry.
+- Editorial grids.
+- Fine gold decorative lines.
+- Generous negative space.
+- Soft lighting.
+- Beautiful image framing.
+- Paper and velvet textures.
+- Subtle decorative borders.
+
+Avoid generic dashboard components, unnecessary cards, excessive glassmorphism, and repetitive rounded rectangles.
+
+---
+
+# 06. AI IMAGE GENERATION PIPELINE
+
+Generate original visual assets before completing the frontend.
+
+Discover available authorized image-generation tools:
+
+- Native AI image generation.
+- OpenAI image-generation capabilities.
+- ComfyUI.
+- FLUX.
+- Stable Diffusion XL.
+- Blender rendering.
+- Other authorized image-generation tools.
+
+Use one consistent visual art direction.
+
+Do not rely on random remote image URLs.
+
+Save final optimized images locally.
+
+Use WebP or AVIF where appropriate, with PNG for assets requiring transparency.
+
+Generate separate images rather than a single image collage.
+
+## IMAGE 01 — CHRISTMAS VILLAGE HERO
+
+Prompt:
+
+A magical snow-covered European Christmas village at blue hour, beautiful historic houses decorated with warm golden fairy lights, elegant pine garlands, red ribbons, glowing Christmas trees, snow-covered rooftops, softly falling snow, warm windows, romantic peaceful winter atmosphere, cinematic wide-angle photography, realistic materials, luxurious Christmas editorial art direction, deep midnight blue shadows, champagne gold lighting, intricate environmental details, generous negative space for website typography, no text, no watermark, landscape 16:9.
+
+Save:
+
+`public/assets/images/christmas-village.webp`
+
+## IMAGE 02 — THE CHRISTMAS TREE
+
+Prompt:
+
+An exceptionally beautiful Christmas tree in an elegant candlelit winter interior, lush evergreen branches, antique gold ornaments, deep burgundy velvet ribbons, delicate warm fairy lights, beautiful wrapped presents beneath the tree, a glowing golden star at the top, romantic luxury Christmas photography, realistic needles and fabric textures, soft depth of field, refined composition, no text, no watermark.
+
+Save:
+
+`public/assets/images/christmas-tree.webp`
+
+## IMAGE 03 — CHRISTMAS STREET
+
+Prompt:
+
+Romantic snowy Christmas market street at night, warm wooden market stalls, glowing festive lanterns, elegant Christmas wreaths, gold fairy lights, softly falling snow, church silhouette in the distance, peaceful festive atmosphere, cinematic editorial photography, realistic perspective, nostalgic winter mood, deep blue and warm gold color palette, no text, no watermark.
+
+Save:
+
+`public/assets/images/christmas-street.webp`
+
+## IMAGE 04 — THE NATIVITY
+
+Prompt:
+
+A respectful traditional Christmas nativity scene, humble wooden stable, baby Jesus in a manger, Mary and Joseph, soft candlelight, a luminous Bethlehem star in the night sky, peaceful sacred atmosphere, delicate realistic handcrafted figurines, warm golden illumination, elegant Christmas editorial photography, no text, no watermark.
+
+Save:
+
+`public/assets/images/nativity.webp`
+
+## IMAGE 05 — THE WARMTH OF CHRISTMAS
+
+Prompt:
+
+Cozy romantic Christmas fireplace interior, glowing fire, red Christmas stockings, pine garlands, warm candles, two ceramic mugs of hot chocolate, gingerbread cookies, cinnamon sticks, beautifully decorated Christmas yule log cake, warm knitted blankets, snowy window, intimate nostalgic winter atmosphere, cinematic photography, realistic materials, rich burgundy and forest green details, no text, no watermark.
+
+Save:
+
+`public/assets/images/cozy-christmas.webp`
+
+## IMAGE 06 — CHRISTMAS GIFT
+
+Prompt:
+
+A luxurious romantic Christmas gift box wrapped in deep burgundy velvet paper, elegant champagne gold satin ribbon and bow, placed beside pine branches, miniature gold ornaments, warm candles and delicate fairy lights, beautiful realistic gift packaging, premium Christmas editorial product photography, sophisticated cinematic lighting, no lettering, no watermark.
+
+Save:
+
+`public/assets/images/christmas-gift.webp`
+
+## IMAGE 07 — LOVE LETTER
+
+Prompt:
+
+An elegant handwritten-style Christmas love letter on textured ivory parchment, blank letter surface without readable text, antique gold wax seal with a delicate heart, deep red envelope, pine branches, subtle Christmas ornaments, candlelight, sophisticated romantic editorial photography, beautiful tactile paper textures, no watermark.
+
+Save:
+
+`public/assets/images/love-letter.webp`
+
+All actual letter content must be rendered with HTML.
+
+Do not rely on AI-generated lettering.
+
+## IMAGE 08 — THE FINAL CHRISTMAS NIGHT
+
+Prompt:
+
+A breathtaking romantic Christmas night, enormous illuminated Christmas tree in a snow-covered winter square, golden fairy lights, soft snowfall, distant stars, beautiful historic buildings, warm festive windows, peaceful magical atmosphere, hopeful cinematic ending, elegant Christmas film photography, champagne gold and midnight blue color grading, no text, no watermark, widescreen composition.
+
+Save:
+
+`public/assets/images/christmas-finale.webp`
+
+## Additional transparent assets
+
+Create or acquire:
+
+- Snowflake sprites.
+- Golden star.
+- Pine branches.
+- Red Christmas ornaments.
+- Golden Christmas ornaments.
+- Candy cane.
+- Christmas bells.
+- Christmas stockings.
+- Gingerbread cookies.
+- Red gift ribbon.
+- Wax seal.
+- Christmas wreath.
+- Decorative sparkles.
+- Soft bokeh light sprites.
+
+Save under:
+
+`public/assets/decorations/`
+
+Inspect all generated assets.
+
+Remove defective objects, distorted details, visible watermarks, inconsistent visual styling, and unsuitable compositions.
+
+If an image-generation tool is unavailable, document the actual fallback method.
+
+---
+
+# 07. OPTIONAL BLENDER MCP ASSET PRODUCTION
+
+If Blender MCP is already connected, use it to create optional original decorative assets.
+
+Discover actual supported Blender MCP tool schemas.
+
+Possible assets:
+
+- Luxury Christmas gift box.
+- Satin ribbon.
+- Golden Christmas bell.
+- Christmas ornament.
+- Bethlehem star.
+- Snow globe.
+- Wax-sealed envelope.
+- Decorative Christmas tree.
+
+Use Blender to create elegant geometry, realistic materials, soft studio lighting, and transparent-background renders.
+
+Export optimized WebP or PNG images for frontend use.
+
+Export GLB only if a genuine interactive 3D feature is justified.
+
+Do not make Three.js a mandatory dependency for the main website.
+
+GSAP, ScrollTrigger, Lenis, HTML, CSS, and optimized image layers are the primary experience architecture.
+
+Preserve unrelated Blender scene content and save project-owned source files separately.
+
+---
+
+# 08. WEBSITE STRUCTURE — SEVEN CINEMATIC CHAPTERS
+
+## CHAPTER 01 — A CHRISTMAS NIGHT
+
+Section ID:
+
+`#home`
+
+Create a full-screen immersive Christmas village hero.
+
+Visual elements:
+
+- Snow-covered Christmas village.
+- Layered snowfall.
+- Distant golden lights.
+- Christmas trees.
+- Soft atmospheric gradients.
+- Gentle foreground pine branches.
+- Subtle stars.
+- Elegant typography.
+
+Main text:
+
+**MERRY CHRISTMAS**
+
+**Lê Hoài Anh**
+
+**2026**
+
+Supporting message:
+
+“Giáng sinh này, anh muốn dành tặng em một điều thật đặc biệt.”
+
+Secondary message:
+
+“Không phải món quà đắt tiền, mà là một góc nhỏ của thế giới được tạo nên chỉ dành cho em.”
+
+Primary button:
+
+**Mở món quà của anh**
+
+Secondary invitation:
+
+“Cuộn xuống để bắt đầu hành trình Giáng sinh của chúng mình.”
+
+### Hero choreography
+
+Use a carefully designed GSAP timeline.
+
+Sequence:
+
+1. Background fades into view.
+2. Warm lights gradually appear.
+3. Snowfall begins.
+4. Small Christmas label reveals.
+5. MERRY CHRISTMAS reveals line by line.
+6. Lê Hoài Anh appears with an elegant masked text reveal.
+7. Supporting text fades upward.
+8. Main CTA appears.
+9. Scroll invitation gently animates.
+
+During scrolling:
+
+- Background moves slower than the document.
+- Foreground decorations move slightly faster.
+- Main heading gradually fades and moves upward.
+- Village composition gently scales.
+- The next section enters naturally.
+
+Use refined cinematic movement, not aggressive scaling or rapid zooming.
+
+---
+
+## CHAPTER 02 — THE MAGIC OF CHRISTMAS
+
+Section ID:
+
+`#christmas-magic`
+
+Heading:
+
+**Giáng sinh là mùa của những điều kỳ diệu.**
+
+Introduce the atmosphere of Christmas:
+
+- Red, green, white, and warm golden lighting.
+- Christmas streets.
+- Peaceful church bells.
+- Holiday music.
+- Warm food.
+- Family gatherings.
+- Kindness and generosity.
+
+Copy:
+
+“Khi những con phố bắt đầu lung linh ánh đèn, khi tiếng chuông ngân vang và những giai điệu Giáng sinh trở lại, thế giới dường như trở nên dịu dàng hơn.”
+
+“Và giữa tất cả những điều đẹp đẽ ấy, anh lại nghĩ đến em.”
+
+Create a cinematic pinned storytelling section.
+
+Use sequential images of:
+
+1. Christmas village.
+2. Christmas market.
+3. Beautiful Christmas tree.
+4. Candlelit Christmas interior.
+
+Use ScrollTrigger scrub to transition between compositions.
+
+Implement subtle crossfades, layered parallax, masked image reveals, and synchronized text transitions.
+
+The section must remain readable and navigable without animation.
+
+On mobile, replace complex pinning with naturally flowing stacked images and lightweight reveals.
+
+---
+
+## CHAPTER 03 — CHRISTMAS SYMBOLS
+
+Section ID:
+
+`#symbols`
+
+Heading:
+
+**Những điều nhỏ bé làm nên Giáng sinh.**
+
+Create an elegant editorial gallery of Christmas symbols.
+
+Include all nine symbols:
+
+### Christmas Tree
+
+Cây thông Noel.
+
+Meaning:
+
+Sức sống, hy vọng và sự bền bỉ giữa mùa đông.
+
+### Bethlehem Star
+
+Ngôi sao Giáng sinh.
+
+Meaning:
+
+Ánh sáng dẫn đường và niềm tin.
+
+### Nativity Scene
+
+Hang đá và máng cỏ.
+
+Meaning:
+
+Sự khiêm nhường, tình yêu thương và bình an trong truyền thống Kitô giáo.
+
+Present the scene respectfully.
+
+### Santa Claus
+
+Ông già Noel.
+
+Meaning:
+
+Niềm vui, lòng hào phóng và tinh thần sẻ chia.
+
+### Christmas Wreath
+
+Vòng lá Giáng sinh và vòng lá mùa Vọng.
+
+Meaning:
+
+Sự trường tồn, hy vọng và tình yêu.
+
+Distinguish an ordinary decorative Christmas wreath from a traditional Advent wreath with candles when explaining them.
+
+### Christmas Stockings
+
+Tất Giáng sinh.
+
+Meaning:
+
+Những món quà bất ngờ và niềm vui tuổi thơ.
+
+### Christmas Bells
+
+Chuông Giáng sinh.
+
+Meaning:
+
+Tin vui, niềm hân hoan và những khởi đầu tốt đẹp.
+
+### Candy Cane
+
+Kẹo gậy.
+
+Meaning:
+
+Những cách diễn giải biểu tượng phổ biến về tình yêu thương, sự tinh khôi và hình ảnh người chăn cừu.
+
+Describe symbolic interpretations as traditions, not proven historical origins.
+
+### Bûche de Noël
+
+Bánh khúc cây.
+
+Meaning:
+
+Sự ấm áp và truyền thống quây quần bên nhau.
+
+Create a horizontal scroll gallery on desktop only when appropriate.
+
+Each item should include:
+
+- Beautiful isolated image.
+- Vietnamese title.
+- Short description.
+- Subtle gold decorative line.
+- Accessible semantic content.
+
+Use GSAP ScrollTrigger to connect horizontal translation with vertical scroll.
+
+Calculate actual travel distance dynamically.
+
+Refresh the timeline after image loading and viewport resizing.
+
+Avoid horizontal overflow.
+
+On mobile and reduced-motion devices, display a normal responsive vertical gallery.
+
+---
+
+## CHAPTER 04 — THE WARMTH OF LOVE
+
+Section ID:
+
+`#warmth`
+
+Heading:
+
+**Điều ấm áp nhất của mùa đông.**
+
+Visual:
+
+A cozy Christmas fireplace with glowing embers, pine garlands, candles, hot chocolate, gingerbread cookies, and falling snow outside the window.
+
+Use layered composition:
+
+- Background room.
+- Window snow layer.
+- Fireplace glow.
+- Foreground pine branches.
+- Candlelight.
+- Decorative gifts.
+
+Text:
+
+“Người ta nói mùa đông trở nên ấm áp hơn khi có một người để yêu thương.”
+
+“Với anh, sự ấm áp ấy không chỉ đến từ ánh lửa, chiếc áo len hay một cốc sô-cô-la nóng.”
+
+“Mà còn đến từ việc biết rằng, trong thế giới rộng lớn này, anh có em.”
+
+Use slow image parallax, elegant typography reveals, and subtle animated light.
+
+Make this chapter quieter than the previous sections.
+
+Do not use excessive motion while the visitor reads.
+
+---
+
+## CHAPTER 05 — OUR LITTLE MEMORIES
+
+Section ID:
+
+`#memories`
+
+Heading:
+
+**Những khoảnh khắc có em.**
+
+Create a romantic photo album inspired by:
+
+- Christmas postcards.
+- Polaroid photographs.
+- Vintage love letters.
+- Handwritten captions.
+- Decorative red ribbons.
+- Gold photo corners.
+- Warm paper textures.
+
+Load real personal photographs from:
+
+`public/assets/photos/`
+
+Suggested filenames:
+
+- photo-01.jpg
+- photo-02.jpg
+- photo-03.jpg
+- photo-04.jpg
+- photo-05.jpg
+- photo-06.jpg
+
+Make photo data configurable in:
+
+`src/data/memories.ts`
+
+Do not invent real relationship dates, locations, anniversaries, or memories.
+
+Do not generate fake photographs of Lê Hoài Anh or the couple.
+
+If no personal photographs are available, hide the personal gallery gracefully and use an original Christmas postcard composition with general romantic messages.
+
+Do not display broken photo frames or placeholder filenames.
+
+Example messages:
+
+- “Những điều giản dị đôi khi lại là những điều đẹp nhất.”
+- “Cảm ơn em vì đã xuất hiện trong cuộc sống của anh.”
+- “Anh mong chúng mình sẽ còn có thêm thật nhiều kỷ niệm đẹp.”
+- “Có những khoảnh khắc anh chỉ muốn thời gian trôi chậm lại.”
+
+Animate photographs using:
+
+- Masked reveals.
+- Soft rotation.
+- Staggered entrance.
+- Subtle depth parallax.
+- Gentle stacking.
+- Small image zoom on hover.
+
+Avoid excessive card rotation or unstable layouts.
+
+Optional photo viewer:
+
+- Open actual photograph.
+- Keyboard-accessible navigation.
+- Escape to close.
+- Focus restoration.
+- Mobile swipe when appropriate.
+
+---
+
+## CHAPTER 06 — MAKE A CHRISTMAS WISH
+
+Section ID:
+
+`#wish`
+
+Heading:
+
+**Điều ước Giáng sinh của em.**
+
+Create a magical interactive Christmas tree.
+
+Visual elements:
+
+- Beautiful illuminated Christmas tree.
+- Golden star.
+- Elegant Christmas ornaments.
+- Glowing fairy lights.
+- Presents.
+- Soft snowfall.
+- Warm golden particles.
+
+Main interaction:
+
+Allow Hoài Anh to click or tap the star.
+
+Button label:
+
+**Chạm vào ngôi sao và ước một điều nhé.**
+
+On activation:
+
+1. Golden star gently illuminates.
+2. Tree lights brighten sequentially.
+3. A restrained burst of golden particles appears.
+4. A beautiful wish panel opens.
+5. A romantic message appears.
+
+Message:
+
+“Anh không biết điều ước của em là gì, nhưng anh mong mọi điều tốt đẹp nhất sẽ đến với em.”
+
+Optional wish input:
+
+“Năm nay em ước điều gì?”
+
+Provide:
+
+- An optional text area.
+- A save-wish button.
+- A confirmation message.
+- A clear-wish button.
+
+Save the wish locally in the visitor’s browser only.
+
+Do not transmit the wish to a server.
+
+Do not secretly collect personal information.
+
+Allow the interaction to be replayed.
+
+Provide a reduced-motion alternative without particle bursts.
+
+Ensure the star is accessible as a keyboard-operable button with an accessible name.
+
+---
+
+## CHAPTER 07 — A GIFT JUST FOR YOU
+
+Section ID:
+
+`#gift`
+
+This is the emotional climax.
+
+Heading:
+
+**Một món quà chỉ dành riêng cho em.**
+
+Display a luxurious burgundy Christmas gift box with a golden ribbon.
+
+Text:
+
+“Hoài Anh à, anh có một món quà nhỏ muốn dành tặng em.”
+
+Button:
+
+**Mở quà của anh**
+
+### Gift opening sequence
+
+Create an original GSAP timeline.
+
+Animation:
+
+1. Gift box gently rises.
+2. Golden ribbon loosens.
+3. Gift box lid lifts upward.
+4. Warm golden light appears.
+5. A small number of snowflakes and stars emerge.
+6. An ivory envelope rises from the box.
+7. The red wax seal opens.
+8. The love letter unfolds.
+9. The message reveals gradually.
+
+Use layered HTML, CSS, SVG, or transparent images to represent movable gift components.
+
+Do not simply animate a single flat gift image and pretend that its lid opens independently.
+
+Keep the animation replayable.
+
+Prevent duplicate timelines from rapid repeated clicks.
+
+Make the complete letter readable without waiting for every animation to finish.
+
+Include a skip-animation option when needed.
+
+### LOVE LETTER CONTENT
+
+**Gửi Lê Hoài Anh, cô gái anh yêu.**
+
+Giáng sinh 2026,
+
+Anh muốn dành tặng em một điều thật đặc biệt trong mùa đông này.
+
+Có thể ngoài kia đang có rất nhiều ánh đèn đẹp, rất nhiều món quà được chuẩn bị và rất nhiều lời chúc được gửi đi.
+
+Nhưng đối với anh, điều đẹp nhất của Giáng sinh chính là có một người để nhớ đến, để yêu thương và để mong người ấy luôn được hạnh phúc.
+
+Và người đó là em.
+
+Anh mong mùa Giáng sinh này sẽ mang đến cho em thật nhiều niềm vui, sự bình an và những nụ cười.
+
+Mong em luôn được yêu thương, luôn tự tin vào bản thân và có đủ mạnh mẽ để theo đuổi những điều em mong muốn.
+
+Nếu có những ngày em cảm thấy mệt mỏi, anh mong em nhớ rằng em không cần phải luôn hoàn hảo. Anh chỉ mong em được là chính mình, được sống thật vui và được yêu thương theo cách em xứng đáng.
+
+Cảm ơn em vì đã xuất hiện trong cuộc sống của anh.
+
+Anh mong không chỉ Giáng sinh năm nay, mà cả những mùa Giáng sinh sau này, chúng mình vẫn có thể dành cho nhau những điều dịu dàng và chân thành nhất.
+
+**Merry Christmas, Lê Hoài Anh.**
+
+**Anh yêu em. ❤️**
+
+Ký tên:
+
+**Người luôn mong em hạnh phúc.**
+
+Store all personal content in an easily editable configuration file:
+
+`src/data/personalization.ts`
+
+Allow the website owner to customize the sender’s name, letter, greetings, and photo captions without editing animation logic.
+
+Do not invent the sender's personal name.
+
+---
+
+# 09. FINAL SCENE — MY CHRISTMAS PROMISE
+
+After the letter, create a cinematic full-screen ending.
+
+Visual:
+
+An enormous illuminated Christmas tree in a snowy village square, golden stars, warm lights, soft snowfall, beautiful cinematic atmosphere.
+
+Heading:
+
+**Merry Christmas, My Love.**
+
+Display:
+
+**Lê Hoài Anh**
+
+**24–25.12.2026**
+
+Vietnamese message:
+
+“Chúc em một mùa Giáng sinh thật an lành, thật ấm áp và ngập tràn hạnh phúc.”
+
+“Anh mong rằng dù mùa đông có lạnh đến đâu, trái tim em vẫn luôn được sưởi ấm bởi những điều tốt đẹp.”
+
+Final statement:
+
+**Giáng sinh có em, đối với anh đã là một điều kỳ diệu.**
+
+Include:
+
+- Đọc lại lá thư.
+- Mở lại món quà.
+- Trở về đầu trang.
+- Lưu thiệp Giáng sinh.
+- Copy lời chúc.
+
+Create a personalized downloadable Christmas postcard using Canvas or SVG with locally available visual assets.
+
+Include the recipient name, Christmas date, and a short greeting.
+
+Verify the download contains actual image data.
+
+Do not show fake download buttons.
+
+End with a small signature:
+
+“Made with love, especially for Lê Hoài Anh.”
+
+---
+
+# 10. CHRISTMAS COUNTDOWN
+
+Implement an accurate Christmas countdown.
+
+Timezone:
+
+`Asia/Ho_Chi_Minh`
+
+Christmas Eve:
+
+Thursday, December 24, 2026.
+
+Christmas Day:
+
+Friday, December 25, 2026.
+
+Countdown target:
+
+`2026-12-25T00:00:00+07:00`
+
+Display:
+
+- Ngày.
+- Giờ.
+- Phút.
+- Giây.
+
+Before December 24:
+
+“Đếm ngược đến Giáng sinh.”
+
+During December 24 in Vietnam:
+
+“Đêm Giáng sinh đã đến.”
+
+Continue showing the countdown to Christmas Day if appropriate.
+
+On December 25:
+
+“Merry Christmas, Hoài Anh!”
+
+After December 25:
+
+“Giáng sinh đã qua, nhưng những điều yêu thương vẫn còn ở lại.”
+
+Never show negative countdown values.
+
+Do not automatically change the project year.
+
+Keep the website available after Christmas.
+
+Test countdown behavior before, during, and after the holiday using simulated clock values.
+
+Do not announce countdown changes to screen readers every second.
+
+---
+
+# 11. CORE GSAP + LENIS MOTION ARCHITECTURE
+
+GSAP, ScrollTrigger, and Lenis are mandatory.
+
+Install compatible dependencies using the existing package manager.
+
+Use local package imports instead of depending on unstable remote CDN URLs.
+
+Use:
+
+- GSAP core.
+- ScrollTrigger.
+- Lenis.
+- Lenis CSS.
+- Native semantic document scrolling.
+
+Use one global Lenis instance.
+
+Synchronize Lenis with ScrollTrigger.
+
+Drive Lenis from the GSAP ticker.
+
+Do not run an additional Lenis requestAnimationFrame loop.
+
+Use the official integration pattern appropriate to the installed versions.
+
+Example implementation:
+
+    import Lenis from "lenis";
+    import "lenis/dist/lenis.css";
+    import { gsap } from "gsap";
+    import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+    gsap.registerPlugin(ScrollTrigger);
+
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)"
+    ).matches;
+
+    if (!reducedMotion) {
+      const lenis = new Lenis({
+        autoRaf: false,
+        lerp: 0.08,
+        smoothWheel: true,
+        anchors: true
+      });
+
+      const updateLenis = (time: number) => {
+        lenis.raf(time * 1000);
+      };
+
+      lenis.on("scroll", ScrollTrigger.update);
+      gsap.ticker.add(updateLenis);
+      gsap.ticker.lagSmoothing(0);
+
+      // Implement a real cleanup function:
+      // Remove ticker callbacks.
+      // Destroy Lenis.
+      // Revert registered GSAP contexts.
+      // Remove application-owned event listeners.
+    }
+
+Adapt this example to the actual application lifecycle.
+
+Do not copy incomplete example code without implementing cleanup.
+
+Use native scrolling when reduced motion is enabled.
+
+Prefer native touch scrolling on mobile.
+
+Do not create duplicate scroll controllers.
+
+Do not use CSS scroll-behavior smooth together with Lenis where it causes conflicts.
+
+Avoid unnecessary scrollerProxy configuration for the default window-scrolling architecture.
+
+---
+
+# 12. MOTION DESIGN SYSTEM
+
+Create a reusable motion system inspired by the primary skill.
+
+Use declarative attributes where appropriate:
+
+- data-motion-text
+- data-reveal
+- data-reveal-group
+- data-reveal-item
+- data-image-reveal
+- data-parallax-section
+- data-parallax-image
+- data-magnetic
+- data-mouse-parallax
+- data-mouse-depth
+
+Implement reusable motion modules.
+
+## Text animations
+
+- Masked line reveal.
+- Staggered word reveal.
+- Elegant fade-up.
+- Controlled letter reveal.
+- Small decorative text transitions.
+
+Preserve Vietnamese characters and Unicode grapheme clusters.
+
+Do not split Vietnamese combining characters incorrectly.
+
+Preserve accessible text for screen readers.
+
+## Image animations
+
+- Clip-path reveal.
+- Vertical mask reveal.
+- Slow cinematic zoom.
+- Layered parallax.
+- Crossfade transitions.
+- Subtle foreground movement.
+
+## Scroll animations
+
+- Scroll-scrubbed timelines.
+- Limited pinned storytelling scenes.
+- Horizontal gallery on desktop.
+- Chapter progress indicators.
+- Smooth section handoffs.
+- Controlled footer reveal.
+
+## Interactive animations
+
+- Magnetic buttons.
+- Gentle hover movement.
+- Image hover zoom.
+- Animated arrow.
+- Ornament illumination.
+- Gift opening timeline.
+- Envelope unfolding timeline.
+- Star wish interaction.
+
+## Motion timing
+
+Starting parameters:
+
+- Primary reveal duration: 0.75–1.1 seconds.
+- Word stagger: 0.035–0.07 seconds.
+- Line stagger: 0.08–0.14 seconds.
+- Hover duration: 0.35–0.6 seconds.
+- Cinematic scrub: 0.8–1.4.
+- Easing: power3.out, power4.out, expo.out.
+- Scroll-linked linear movement: ease none.
+
+Adjust these values after actual visual inspection.
+
+## Motion principles
+
+- Background movement first.
+- Main headline second.
+- Supporting text third.
+- CTA last.
+- Decorative animations must remain secondary.
+- Keep readable text relatively stable.
+- Avoid excessive blur.
+- Avoid abrupt scale changes.
+- Avoid unnecessary bouncy or elastic animations.
+- Limit simultaneous effects.
+- Avoid animating layout properties during scrolling.
+- Prefer transform and opacity.
+
+Do not make content permanently invisible when JavaScript fails.
+
+---
+
+# 13. SNOWFALL SYSTEM
+
+Create a beautiful reusable snowfall effect.
+
+Use Canvas 2D or efficient CSS where appropriate.
+
+Support:
+
+- Near, middle, and distant snow layers.
+- Different snowflake sizes.
+- Different falling speeds.
+- Gentle horizontal drift.
+- Subtle wind.
+- Depth variation.
+- Controlled density.
+
+Use a fixed particle budget.
+
+Starting budget:
+
+- Desktop: approximately 80–150 particles.
+- Mobile: approximately 30–60 particles.
+
+Adjust based on measured performance.
+
+Use DPR caps.
+
+Pause animations when the page is hidden.
+
+Reduce or disable snowfall when reduced-motion mode is active.
+
+Snowfall must not intercept pointer interactions.
+
+Do not let snow accumulation obscure the content.
+
+Provide a user-visible snowfall toggle.
+
+---
+
+# 14. FESTIVE LIGHTING AND DECORATIVE EFFECTS
+
+Implement restrained decorative effects:
+
+- Warm golden fairy lights.
+- Candle flicker.
+- Fireplace glow.
+- Soft light bokeh.
+- Star twinkle.
+- Gentle ornament shimmer.
+- Subtle heart particles during special interactions.
+- Gold foil-like gradients.
+- Soft photographic vignette.
+- Gentle mouse-reactive depth.
+
+Use effects selectively.
+
+Avoid expensive large-area blur animations.
+
+Do not recreate particles unnecessarily on every frame.
+
+Avoid rapid flashing.
+
+Do not use intense strobe effects.
+
+---
+
+# 15. CHRISTMAS MUSIC AND AUDIO EXPERIENCE
+
+Create optional background Christmas music.
+
+Preferred direction:
+
+A gentle instrumental Christmas arrangement using soft piano, music box tones, strings, or bells.
+
+Possible traditional compositions:
+
+- Silent Night.
+- Jingle Bells.
+- We Wish You a Merry Christmas.
+
+Use only authorized recordings or properly licensed original arrangements.
+
+Public-domain composition status does not automatically grant rights to a modern recording.
+
+Do not download or embed unauthorized copyrighted recordings.
+
+Do not automatically use commercial recordings of All I Want for Christmas Is You.
+
+If the user provides an authorized audio file, integrate it.
+
+Audio directory:
+
+`public/assets/audio/`
+
+Required controls when audio is available:
+
+- Music on/off.
+- Play/pause.
+- Volume.
+- Mute.
+
+Music must be disabled until the visitor explicitly enables it.
+
+Use a tasteful music toggle:
+
+“Bật nhạc Giáng sinh.”
+
+Handle browser autoplay restrictions gracefully.
+
+Use subtle optional sound effects for:
+
+- Gift opening.
+- Envelope opening.
+- Star interaction.
+- Christmas bells.
+
+Respect the visitor's mute setting across all sound effects.
+
+Do not show a functional-looking music button if no audio exists.
+
+---
+
+# 16. UI, NAVIGATION AND ACCESSIBILITY
+
+Create a minimal cinematic navigation system.
+
+Include:
+
+- Home.
+- Không khí Giáng sinh.
+- Biểu tượng.
+- Kỷ niệm.
+- Điều ước.
+- Món quà.
+
+Display a thin elegant scroll-progress indicator.
+
+Use optional vertical chapter indicators on desktop.
+
+Keep mobile navigation compact.
+
+Include accessible controls for:
+
+- Background music.
+- Snowfall.
+- Reduced motion.
+- Return to top.
+
+Ensure:
+
+- Semantic HTML.
+- Appropriate heading hierarchy.
+- Correct document language vi.
+- Keyboard navigation.
+- Visible keyboard focus.
+- Accessible button names.
+- Appropriate contrast.
+- Descriptive image alt text.
+- Decorative images hidden from assistive technology.
+- Comfortable touch targets.
+- Accessible dialog behavior.
+- Escape-to-close support.
+- Focus restoration.
+- Reduced-motion support.
+
+Disable magnetic effects and custom cursor behavior on touch devices.
+
+Do not replace the native cursor in a way that makes interactions confusing.
+
+Do not prevent users from scrolling normally.
+
+---
+
+# 17. TECHNICAL STACK
+
+Prefer a lightweight frontend stack.
+
+If no application exists, initialize:
+
+- Vite.
+- TypeScript.
+- HTML and CSS.
+- GSAP.
+- ScrollTrigger.
+- Lenis.
+- Canvas 2D.
+- SVG.
+- Playwright.
+- Vitest where appropriate.
+
+React may be used if the existing project already uses React or it provides a meaningful architectural benefit.
+
+Do not introduce unnecessary frameworks, servers, databases, or authentication.
+
+The website should be deployable as a static website.
+
+Use properly versioned dependencies and a package lockfile.
+
+Use local assets.
+
+Make asset paths compatible with static-hosting base paths.
+
+---
+
+# 18. PROJECT STRUCTURE
+
+Suggested architecture:
+
+    christmas-with-you-2026/
+      public/
+        assets/
+          images/
+          photos/
+          decorations/
+          audio/
+          fonts/
+          postcards/
+      src/
+        core/
+          smooth-scroll.ts
+          motion-system.ts
+          animation-lifecycle.ts
+          quality-manager.ts
+        motion/
+          hero.ts
+          text-reveal.ts
+          image-reveal.ts
+          parallax.ts
+          pinned-story.ts
+          horizontal-gallery.ts
+          magnetic.ts
+          chapter-progress.ts
+        effects/
+          snowfall.ts
+          fairy-lights.ts
+          particles.ts
+        interactions/
+          gift-opening.ts
+          love-letter.ts
+          wish-star.ts
+          photo-gallery.ts
+          postcard-export.ts
+          countdown.ts
+          audio-manager.ts
+        data/
+          personalization.ts
+          memories.ts
+          christmas-symbols.ts
+        styles/
+          tokens.css
+          global.css
+          responsive.css
+          motion.css
+          sections.css
+        main.ts
+      tests/
+        unit/
+        e2e/
+      screenshots/
+      reports/
+      blender/
+      ENVIRONMENT_REPORT.md
+      ART_DIRECTION.md
+      MOTION_LEDGER.md
+      ASSET_MANIFEST.json
+      QA_REPORT.md
+      README.md
+      package.json
+
+Adapt this architecture to actual project requirements.
+
+Avoid creating empty files merely to match the proposed structure.
+
+---
+
+# 19. RESPONSIVE DESIGN
+
+Create intentionally composed layouts for:
+
+- Large desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Test at:
+
+- 1920 × 1080.
+- 1440 × 900.
+- 1280 × 720.
+- 768 × 1024.
+- 390 × 844.
+- 375 × 812.
+
+On mobile:
+
+- Preserve natural touch scrolling.
+- Reduce pinned storytelling complexity.
+- Replace horizontal galleries with vertical content when needed.
+- Reduce decorative particle counts.
+- Disable custom cursor.
+- Disable magnetic movement.
+- Reduce expensive effects.
+- Keep typography readable.
+- Keep all controls reachable.
+- Ensure the gift-opening experience fits the viewport.
+- Ensure the love letter can be read naturally.
+
+The mobile experience must feel intentionally designed, not like a compressed desktop page.
+
+---
+
+# 20. PERFORMANCE OPTIMIZATION
+
+Target a smooth premium experience.
+
+Starting performance targets:
+
+- Approximately 60 FPS on capable desktop devices.
+- Approximately 30–60 FPS on mobile devices.
+- Initial asset transfer ideally under 3 MB.
+- LCP target around 2.5 seconds or less under representative conditions.
+- CLS target no greater than 0.1.
+
+Treat these as engineering targets, not guaranteed results.
+
+Measure actual performance.
+
+Implement:
+
+- Optimized WebP or AVIF images.
+- Responsive image sizes.
+- Lazy loading for below-the-fold images.
+- Prioritized loading for the hero image.
+- Explicit image dimensions.
+- Efficient font loading.
+- Font fallbacks.
+- Minimal JavaScript.
+- Bounded particle systems.
+- Visibility-based animation.
+- Hidden-tab pause.
+- Proper event listener cleanup.
+- GSAP timeline cleanup.
+- Lenis cleanup.
+- ScrollTrigger cleanup.
+
+Use ScrollTrigger.refresh() after relevant fonts, images, or layout changes.
+
+Debounce resize operations where appropriate.
+
+Avoid duplicate ScrollTrigger instances.
+
+Do not preload every large image.
+
+Never sacrifice content readability solely to improve benchmark scores.
+
+---
+
+# 21. PRIVACY AND PERSONALIZATION
+
+Create a single personalization configuration.
+
+Suggested fields:
+
+- recipientName: "Lê Hoài Anh"
+- senderName: editable optional value
+- christmasYear: 2026
+- greeting
+- loveLetter
+- finalMessage
+- countdownTarget
+- photoGallery
+- audioFile
+- postcardMessage
+
+Do not invent personal facts.
+
+Use only photographs supplied by the project owner.
+
+Do not include tracking pixels, analytics, hidden logging, location collection, or advertising.
+
+Do not secretly send wishes, messages, or interaction data to the project owner.
+
+Store optional preferences locally in the browser.
+
+Use generic social-preview metadata if the website owner wants to preserve privacy.
+
+Add noindex metadata by default for this personal gift website.
+
+Explain that noindex is not access control and that publicly hosted assets can still be accessed.
+
+Do not publish personal photos or deploy the website publicly without authorization.
+
+---
+
+# 22. AUTONOMOUS DEVELOPMENT WORKFLOW
+
+Execute these phases:
+
+PHASE 01 — Discover workspace, skills, dependencies, and tools.
+
+PHASE 02 — Define art direction, page structure, narrative, and motion ledger.
+
+PHASE 03 — Generate original Christmas images and decorative visual assets using available authorized tools.
+
+PHASE 04 — Create optional Blender assets if useful and supported.
+
+PHASE 05 — Implement the static semantic website and responsive design.
+
+PHASE 06 — Implement the global GSAP and Lenis motion architecture.
+
+PHASE 07 — Create all cinematic scroll-driven scenes.
+
+PHASE 08 — Implement snowfall, lights, ornaments, and atmosphere.
+
+PHASE 09 — Implement the countdown, photo gallery, wish star, gift opening, love letter, postcard export, and audio controls.
+
+PHASE 10 — Start the application locally.
+
+PHASE 11 — Inspect every chapter using actual browser rendering.
+
+PHASE 12 — Measure and optimize performance.
+
+PHASE 13 — Perform independent QA and debugging.
+
+PHASE 14 — Fix discovered defects and rerun tests.
+
+PHASE 15 — Complete final documentation and delivery.
+
+Do not terminate after the planning phase.
+
+Deliver actual working code and real visual assets.
+
+---
+
+# 23. AUTOMATED QA AND DEBUGGING AGENT
+
+After implementation, switch into an independent senior QA and debugging role.
+
+Do not trust previous completion claims.
+
+Run the actual application.
+
+Inspect browser console messages, failed network requests, screenshots, animation states, and interactive behaviors.
+
+Check for:
+
+## Code defects
+
+- TypeScript errors.
+- Syntax errors.
+- Broken imports.
+- Missing dependencies.
+- Runtime exceptions.
+- Unhandled promise rejections.
+- Duplicate event listeners.
+- Memory leaks.
+
+## GSAP and Lenis defects
+
+- Duplicate Lenis instances.
+- Duplicate animation loops.
+- Incorrect ticker time units.
+- ScrollTrigger desynchronization.
+- Scroll jitter.
+- Scroll jump.
+- Broken scroll restoration.
+- Incorrect anchor navigation.
+- Pinned sections overlapping.
+- Incorrect pin spacing.
+- Broken reverse scrolling.
+- Timeline desynchronization.
+- Hidden content after animation failure.
+- Incorrect trigger positions after image loading.
+- Broken animation after viewport resizing.
+- Missing cleanup.
+- Horizontal overflow.
+
+## Visual defects
+
+- Missing images.
+- Distorted images.
+- Poor image crop.
+- Broken Vietnamese typography.
+- Incorrect rendering of Lê Hoài Anh.
+- Unreadable text.
+- Poor contrast.
+- Excessive snowfall.
+- Excessive visual effects.
+- Layout instability.
+- Poor mobile composition.
+- Unfinished placeholder content.
+
+## Interaction defects
+
+- Gift box cannot open.
+- Gift animation cannot replay.
+- Rapid clicking breaks timelines.
+- Love letter cannot close or reopen.
+- Countdown becomes negative.
+- Incorrect timezone.
+- Wish input fails.
+- Local preference storage fails.
+- Music does not respect user interaction.
+- Snowfall toggle fails.
+- Gallery controls fail.
+- Downloaded Christmas postcard is empty.
+- Navigation buttons do not work.
+
+## Accessibility defects
+
+- Keyboard traps.
+- Missing focus indicators.
+- Inaccessible dialogs.
+- Missing accessible labels.
+- Reduced-motion preference ignored.
+- Text unreadable without JavaScript.
+- Broken touch interactions.
+
+Classify defects:
+
+- P0: Critical.
+- P1: High.
+- P2: Medium.
+- P3: Low.
+
+For each reproducible defect, execute:
+
+    INSPECT
+      → REPRODUCE
+      → IDENTIFY ROOT CAUSE
+      → IMPLEMENT FIX
+      → RUN TESTS
+      → INSPECT ACTUAL RENDER
+      → VERIFY FIX
+      → CHECK REGRESSIONS
+
+Do not merely write a bug report.
+
+Fix the actual source code.
+
+Do not suppress console errors to hide defects.
+
+Do not remove required interactions as an undocumented workaround.
+
+Continue until all reproducible P0 and P1 defects are resolved or explicitly documented as blocked.
+
+---
+
+# 24. BROWSER TESTING
+
+Use Playwright or equivalent browser automation.
+
+Test:
+
+1. Initial page load.
+2. Hero rendering.
+3. All chapter transitions.
+4. Slow scrolling.
+5. Fast scrolling.
+6. Reverse scrolling.
+7. Scrollbar dragging.
+8. Anchor navigation.
+9. Reloading at a deep scroll position.
+10. Desktop and mobile resizing.
+11. Horizontal gallery.
+12. Star wish interaction.
+13. Gift opening.
+14. Gift replay.
+15. Love letter.
+16. Photo gallery when photos exist.
+17. Music controls when audio exists.
+18. Snowfall toggle.
+19. Countdown before Christmas.
+20. Countdown on Christmas Eve.
+21. Countdown on Christmas Day.
+22. Countdown after Christmas.
+23. Postcard download.
+24. Keyboard-only navigation.
+25. Reduced-motion mode.
+26. JavaScript failure or static fallback.
+27. Missing asset handling.
+
+Capture real screenshots of every chapter.
+
+Capture the gift before opening, during the reveal, and after the letter appears.
+
+Inspect desktop and mobile screenshots.
+
+Run appropriate available commands:
+
+- Type checking.
+- Linting.
+- Unit testing.
+- Browser integration testing.
+- Production build.
+
+Do not claim tests were passed if they were not executed.
+
+---
+
+# 25. FINAL INDEPENDENT VISUAL REVIEW
+
+Act as an independent creative director.
+
+Evaluate:
+
+- Does the website feel like a personal gift?
+- Does it feel magical and cinematic?
+- Is Hoài Anh clearly the intended recipient?
+- Does the story have a meaningful emotional progression?
+- Are the Christmas symbols presented respectfully?
+- Are the images consistent?
+- Does the typography feel refined?
+- Is the motion elegant rather than distracting?
+- Is scrolling smooth and natural?
+- Does the gift reveal feel special?
+- Is the love letter readable and sincere?
+- Is mobile presentation as carefully designed as desktop?
+- Does every visible control work?
+
+If any section feels like a generic AI template, redesign it.
+
+Prioritize emotional quality, visual coherence, performance, and usability.
+
+---
+
+# 26. DEFINITION OF DONE
+
+The project is complete only when:
+
+- The Christmas website is actually implemented.
+- The primary Cinematic GSAP Lenis Motion System skill has been applied.
+- GSAP and ScrollTrigger animations function correctly.
+- Lenis and ScrollTrigger are synchronized.
+- All seven main chapters and the final scene are implemented.
+- The recipient name is exactly Lê Hoài Anh.
+- Vietnamese content displays correctly.
+- Christmas dates are correct.
+- Countdown works without negative values.
+- Original or appropriately licensed visual assets are integrated.
+- All required interactive controls function.
+- The gift opening and love letter reveal work.
+- The website is responsive.
+- Reduced-motion mode works.
+- Actual browser rendering has been inspected.
+- Available automated tests pass.
+- Production build succeeds.
+- Reproducible critical defects are resolved.
+- Remaining limitations are honestly documented.
+
+Do not deliver unfinished mockups or placeholder experiences.
+
+---
+
+# 27. FINAL DELIVERABLES
+
+Deliver:
+
+1. Complete website source code.
+2. Original or legally acquired Christmas images.
+3. Optimized visual assets.
+4. Optional Blender source assets.
+5. Editable personalization configuration.
+6. Christmas love letter.
+7. Working interactive Christmas gift.
+8. Working countdown.
+9. Working Christmas wish interaction.
+10. Downloadable personalized postcard.
+11. Responsive motion system.
+12. Automated tests.
+13. Actual desktop and mobile screenshots.
+14. ENVIRONMENT_REPORT.md.
+15. ART_DIRECTION.md.
+16. MOTION_LEDGER.md.
+17. ASSET_MANIFEST.json.
+18. QA_REPORT.md.
+19. README.md.
+20. Actual local preview URL when the server is running.
+
+QA_REPORT.md must document:
+
+- Tools actually used.
+- Skills actually applied.
+- Assets actually generated.
+- Defects discovered.
+- Root causes.
+- Files changed.
+- Repairs implemented.
+- Tests executed.
+- Actual results.
+- Performance measurements.
+- Remaining limitations.
+
+Do not fabricate test results, screenshots, assets, deployment URLs, or performance metrics.
+
+---
+
+# 28. FINAL EXECUTION DIRECTIVE
+
+Begin by inspecting the local workspace.
+
+Locate and read:
+
+`agent-skills/web-design/cinematic-gsap-lenis-motion-system/SKILL.md`
+
+Discover actual image-generation, development, Blender MCP, and browser-testing capabilities.
+
+Create an original art direction specifically for Lê Hoài Anh.
+
+Generate the Christmas visual assets.
+
+Implement the complete responsive website.
+
+Build a coherent cinematic GSAP and Lenis motion system.
+
+Implement all romantic interactions and surprises.
+
+Run the website.
+
+Inspect actual browser rendering.
+
+Identify and fix defects.
+
+Rerun tests.
+
+Verify the final experience.
+
+Create a beautiful Christmas gift that feels genuinely personal.
+
+**Project: CHRISTMAS WITH YOU — GIÁNG SINH CÓ EM**
+
+**Dedicated to: Lê Hoài Anh**
+
+**Christmas 2026**
+
+**START AUTONOMOUS PRODUCTION NOW.**

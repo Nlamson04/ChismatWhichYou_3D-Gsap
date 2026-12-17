@@ -1,0 +1,573 @@
+# UNIVERSAL MASTER PATCH
+# THREE.JS SCROLL WORLDS + CINEMATIC GSAP LENIS MOTION SYSTEM
+## STRICT IMPLEMENTATION — NO SHORTCUTS — FIX UNTIL VERIFIED
+
+Bạn phải nâng cấp dự án hiện tại bằng cách kết hợp hai Global Skills:
+
+PRIMARY SKILL:
+$build-threejs-scroll-worlds
+
+SECONDARY SKILL:
+$cinematic-gsap-lenis-motion-system
+
+ĐÂY LÀ YÊU CẦU BẮT BUỘC.
+
+Không được bỏ qua một trong hai Skill.
+
+Không được chỉ đọc Skill rồi không áp dụng.
+
+Không được sử dụng chúng như hai hệ thống độc lập, thiếu đồng bộ.
+
+Mục tiêu là xây dựng một hệ thống 3D và animation thống nhất, hoạt động xuyên suốt toàn bộ website.
+
+LƯU Ý:
+Đây là PATCH CHO DỰ ÁN HIỆN TẠI. Không tạo website mới, không thay đổi chủ đề, không tự ý thay đổi thiết kế tổng thể hoặc loại bỏ chức năng đang hoạt động.
+
+==================================================
+1. ĐỌC VÀ PHÂN TÍCH HAI SKILL TRƯỚC KHI CODE
+==================================================
+
+Trước khi chỉnh sửa source:
+
+1. Tìm Global Skills đã cài.
+2. Đọc toàn bộ SKILL.md của hai Skill.
+3. Đọc các references và demo liên quan.
+4. Phân tích kiến trúc của từng Skill.
+5. Xác định những chức năng có thể kết hợp.
+6. Phát hiện những cơ chế có thể xung đột.
+7. Xác định cách tích hợp phù hợp với source hiện tại.
+
+Nếu không tìm thấy Skill trong Global Skills, tìm trong thư viện Source Library đã cài đặt.
+
+Không được giả vờ đã đọc Skill nếu không truy cập được tài liệu.
+
+Không được bỏ qua bước này để bắt đầu code ngay.
+
+==================================================
+2. KIỂM TRA SOURCE CODE HIỆN TẠI
+==================================================
+
+Kiểm tra toàn bộ:
+
+- Project structure.
+- Framework.
+- Entry points.
+- package.json.
+- Three.js version.
+- GSAP version.
+- Lenis version.
+- Existing ScrollTrigger.
+- Existing animation loops.
+- Existing camera system.
+- Existing scroll system.
+- Existing responsive behavior.
+- Existing models and assets.
+- Existing interactions.
+
+Đặc biệt tìm kiếm:
+
+- Nhiều Lenis instances.
+- Nhiều requestAnimationFrame loops.
+- Nhiều GSAP tickers không cần thiết.
+- ScrollTrigger bị tạo trùng.
+- Camera bị nhiều hệ thống điều khiển.
+- Event listeners không được cleanup.
+- Các đoạn code cuộn trang bị xung đột.
+
+Trước khi chỉnh sửa, kiểm tra Git status và bảo toàn các thay đổi hiện có.
+
+Không xóa chức năng đang hoạt động.
+
+Không viết lại toàn bộ dự án nếu chỉ cần tích hợp hoặc nâng cấp một số module.
+
+==================================================
+3. KIẾN TRÚC KẾT HỢP BẮT BUỘC
+==================================================
+
+Phân chia nhiệm vụ rõ ràng:
+
+A. THREE.JS WORLD ENGINE
+
+Chịu trách nhiệm:
+
+- Persistent 3D World.
+- Main Scene.
+- Camera Journey.
+- World State.
+- Character Animation.
+- Lighting.
+- Environment.
+- Fog.
+- Particle.
+- 3D Interactions.
+- Chapter Progress.
+- 3D Rendering.
+
+B. GSAP MOTION ENGINE
+
+Chịu trách nhiệm:
+
+- Lenis Smooth Scrolling.
+- ScrollTrigger.
+- Text Reveal.
+- Staggered Animation.
+- Image Reveal.
+- UI Transitions.
+- Parallax.
+- Hover Animation.
+- Navigation Animation.
+- Micro Interactions.
+- DOM Animation.
+
+Hai hệ thống phải phối hợp nhưng không được điều khiển cùng một trạng thái theo những cách mâu thuẫn.
+
+Không để GSAP và Three.js cùng sở hữu camera progress.
+
+Không tạo một hệ thống scroll độc lập cho mỗi section.
+
+==================================================
+4. SINGLE SOURCE OF TRUTH — CHỐNG XUNG ĐỘT SCROLL
+==================================================
+
+Đây là yêu cầu kỹ thuật quan trọng nhất.
+
+Thiết lập MỘT NGUỒN TIẾN TRÌNH CUỘN DUY NHẤT.
+
+Ưu tiên native document scroll làm nguồn tiến trình chính.
+
+Lenis chỉ đảm nhiệm smoothing nếu tương thích với kiến trúc dự án.
+
+GSAP ScrollTrigger phải đồng bộ với cùng scroll source.
+
+Three.js Scroll Conductor phải đọc cùng tiến trình này.
+
+Luồng dữ liệu:
+
+Native Document Scroll
+        ↓
+Lenis (optional smoothing)
+        ↓
+Unified Scroll Progress
+        ↓
+ ┌───────────────────────┐
+ │                       │
+Three.js              GSAP
+ │                       │
+Camera/World          DOM/UI
+Character             Text Reveal
+Lighting              Image Reveal
+Atmosphere            UI Animation
+ │                       │
+ └──────────┬────────────┘
+            ↓
+      Unified Experience
+
+Yêu cầu:
+
+- Một Lenis instance.
+- Một scroll authority.
+- Một Unified Scroll Progress.
+- Một camera progress controller.
+- Một cơ chế đồng bộ ScrollTrigger.
+- Không double smoothing.
+- Không double animation ownership.
+
+Nếu dự án sử dụng Lenis:
+
+Phải đồng bộ đúng với GSAP ticker và ScrollTrigger.
+
+Có thể sử dụng mô hình:
+
+lenis.on("scroll", ScrollTrigger.update);
+
+gsap.ticker.add((time) => {
+  lenis.raf(time * 1000);
+});
+
+Phải dùng cùng một lifecycle để quản lý và giải phóng callback.
+
+Không tạo thêm Lenis RAF độc lập nếu GSAP ticker đã đảm nhiệm việc chạy Lenis.
+
+Nếu dự án không phù hợp với Lenis, giữ native scrolling và sử dụng kiến trúc của Three.js Scroll Conductor.
+
+Không cài cả hai hệ thống smoothing mạnh đồng thời.
+
+Trong chế độ Lenis-managed, không thêm damping camera quá mạnh vào Three.js.
+
+Trong chế độ native scroll, có thể sử dụng damping trong Three.js conductor.
+
+Phải kiểm tra thực tế trước khi quyết định chế độ cuối cùng.
+
+==================================================
+5. THREE.JS SCROLL WORLD
+==================================================
+
+Phải tạo hoặc nâng cấp hệ thống:
+
+- Persistent scene.
+- Persistent renderer.
+- Main camera.
+- Unified world progress.
+- Reversible camera path.
+- Chapter state.
+- Local chapter progress.
+- Camera interpolation.
+- Environment state.
+- Character animation state.
+- Lighting state.
+
+Camera phải phản ứng theo tiến trình cuộn.
+
+Không chỉ di chuyển camera ở Hero.
+
+Không được tạo những animation camera tách rời, mỗi section điều khiển một cách khác nhau.
+
+Không tạo camera teleport giữa các section.
+
+Không để camera tiến về trước nhưng môi trường 3D đứng yên như hình nền.
+
+Không để mỗi chapter tạo một renderer mới.
+
+Camera phải có khả năng di chuyển xuôi và ngược chính xác.
+
+Cùng một vị trí scroll phải tái tạo được cùng một trạng thái thế giới.
+
+==================================================
+6. CINEMATIC GSAP + LENIS ANIMATION
+==================================================
+
+Sử dụng GSAP và ScrollTrigger để nâng cấp toàn bộ chuyển động giao diện.
+
+Bắt buộc kiểm tra các hiệu ứng phù hợp:
+
+- Text Reveal.
+- Word-by-word Reveal.
+- Staggered Text.
+- Clip-path Reveal.
+- Image Mask Reveal.
+- Parallax.
+- Section Transition.
+- Navigation Animation.
+- Hover Interaction.
+- Button Micro Interaction.
+- Progress Indicator.
+- Footer Reveal.
+
+Chuyển động phải có mục đích.
+
+Không lạm dụng animation.
+
+Không sử dụng hiệu ứng ngẫu nhiên.
+
+Không để chữ xuất hiện trước nội dung hoặc trước thời điểm camera đến vị trí phù hợp.
+
+Không để DOM animation che khuất đối tượng 3D quan trọng.
+
+Không dùng GSAP ScrollTrigger để tạo một timeline camera cạnh tranh với Three.js conductor.
+
+Nếu sử dụng scrub cho DOM, phải bảo đảm timeline phản ứng chính xác khi cuộn ngược.
+
+==================================================
+7. QUẢN LÝ PIN VÀ SCRUB
+==================================================
+
+Phải sử dụng pin và scrub khi thật sự cần thiết.
+
+Không pin toàn bộ section một cách máy móc.
+
+Không để nhiều pin chồng nhau.
+
+Không để pin spacer làm sai chiều cao hoặc vị trí các chapter.
+
+Không để trang bị khóa cuộn.
+
+Trước khi triển khai pin:
+
+- Kiểm tra scroll height.
+- Kiểm tra chapter anchors.
+- Kiểm tra vị trí camera.
+- Kiểm tra responsive.
+- Kiểm tra scroll xuôi.
+- Kiểm tra scroll ngược.
+
+Ưu tiên dùng một world progress xuyên suốt thay vì pin độc lập cho từng section.
+
+Mọi pin phải có lý do về trải nghiệm và phải được xác minh trong trình duyệt.
+
+==================================================
+8. MOTION QUALITY
+==================================================
+
+Animation phải đạt cảm giác:
+
+- Smooth.
+- Cinematic.
+- Natural.
+- Consistent.
+- Responsive.
+- Reversible.
+
+Có thể sử dụng easing như:
+
+- power2.out
+- power3.out
+- power4.out
+- expo.out
+
+Chọn timing phù hợp với nội dung và chuyển động.
+
+Không sử dụng cùng một duration cho mọi hiệu ứng.
+
+Không lạm dụng bounce hoặc elastic.
+
+Không tạo animation quá nhanh khiến người xem không kịp quan sát.
+
+Không để hiệu ứng UI và camera cạnh tranh sự chú ý của nhau.
+
+==================================================
+9. PERFORMANCE VÀ LIFECYCLE
+==================================================
+
+Phải kiểm soát:
+
+- RAF duplication.
+- GSAP ticker duplication.
+- Scroll listener duplication.
+- Lenis instance duplication.
+- ScrollTrigger leaks.
+- Event listener leaks.
+- WebGL resource leaks.
+- Texture memory.
+- Render loops.
+- Unnecessary layout recalculation.
+
+Khi component unmount hoặc hệ thống bị dispose:
+
+- Destroy Lenis đúng lifecycle.
+- Remove GSAP ticker callback.
+- Kill ScrollTrigger do module sở hữu.
+- Remove event listeners.
+- Disconnect observers.
+- Cancel RAF nếu có.
+- Dispose resources theo ownership.
+
+Không được destroy các resource do module khác đang sử dụng.
+
+Tôn trọng prefers-reduced-motion.
+
+Không hy sinh toàn bộ chất lượng 3D chỉ để đạt hiệu năng.
+
+==================================================
+10. RESPONSIVE
+==================================================
+
+Phải kiểm tra:
+
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+Đặc biệt:
+
+- Cuộn bằng chuột.
+- Trackpad.
+- Touch scrolling.
+- Navigation.
+- Camera composition.
+- Text reveal.
+- ScrollTrigger.
+- Pin behavior.
+- Resize trong khi animation đang chạy.
+
+Không khóa touch scrolling.
+
+Không để nội dung mất khả năng truy cập khi tắt animation.
+
+Không để camera bị crop sai khi thay đổi aspect ratio.
+
+==================================================
+11. BẮT BUỘC TEST TRONG TRÌNH DUYỆT THẬT
+==================================================
+
+Không được chỉ kiểm tra code.
+
+Không được chỉ chạy build.
+
+Phải mở website trong trình duyệt thực tế.
+
+Sử dụng Playwright hoặc browser automation phù hợp với môi trường có sẵn.
+
+Kiểm tra các trường hợp:
+
+TEST 01:
+Cuộn chậm từ đầu đến cuối.
+
+TEST 02:
+Cuộn ngược từ cuối về đầu.
+
+TEST 03:
+Cuộn nhanh qua nhiều section.
+
+TEST 04:
+Kéo trực tiếp scrollbar.
+
+TEST 05:
+Sử dụng trackpad hoặc touch scrolling.
+
+TEST 06:
+Click navigation tới các section.
+
+TEST 07:
+Reload tại vị trí scroll giữa trang.
+
+TEST 08:
+Resize browser khi animation đang chạy.
+
+TEST 09:
+Chuyển tab và quay lại.
+
+TEST 10:
+Kiểm tra khi tắt prefers-reduced-motion.
+
+Phải kiểm tra:
+
+- Camera progress.
+- World progress.
+- Text timing.
+- GSAP timeline.
+- ScrollTrigger.
+- Lenis synchronization.
+- Chapter navigation.
+- Console.
+- Network.
+- Performance.
+
+==================================================
+12. SELF AUDIT — FIX UNTIL VERIFIED
+==================================================
+
+Sau khi triển khai, tự kiểm tra như một QA Engineer độc lập.
+
+Tạo:
+
+qa/DUAL_SKILL_AUDIT.md
+
+qa/SCROLL_TEST_REPORT.md
+
+qa/MOTION_TEST_REPORT.md
+
+qa/PERFORMANCE_REPORT.md
+
+qa/BUG_REPORT.md
+
+Tìm các lỗi:
+
+- Cuộn bị giật.
+- Camera bị trễ hai lần.
+- Text hiển thị sai.
+- Scroll bị khóa.
+- Pin không giải phóng.
+- Timeline bị lệch.
+- Cuộn ngược bị sai.
+- Lenis không đồng bộ.
+- ScrollTrigger chạy trùng.
+- Memory leak.
+- RAF chạy nhiều lần.
+- Animation bị đứng.
+- Responsive bị lỗi.
+
+Khi phát hiện lỗi:
+
+1. Ghi nhận lỗi.
+2. Chụp bằng chứng.
+3. Xác định nguyên nhân gốc.
+4. Sửa trực tiếp source.
+5. Chạy lại build.
+6. Kiểm tra lại trong trình duyệt.
+7. Kiểm tra các chức năng liên quan.
+8. Cập nhật bug report.
+
+Không che lỗi bằng CSS.
+
+Không xóa animation để tránh lỗi.
+
+Không xóa tính năng 3D để làm website chạy nhẹ hơn.
+
+Không tự tuyên bố hoàn thành nếu chưa kiểm thử.
+
+P0 và P1 phải được sửa trước khi bàn giao.
+
+==================================================
+13. BẢO TOÀN DỰ ÁN
+==================================================
+
+Không tự ý:
+
+- Thay đổi chủ đề website.
+- Thay đổi nội dung không được yêu cầu.
+- Xóa các section đang hoạt động.
+- Xóa mô hình 3D hiện có.
+- Thay thế asset chất lượng bằng placeholder.
+- Thay đổi framework không cần thiết.
+- Cài dependency không tương thích.
+- Viết lại toàn bộ dự án để tránh sửa lỗi cũ.
+
+Mọi thay đổi phải phục vụ việc tích hợp hai Skill và nâng cấp chất lượng chuyển động.
+
+==================================================
+14. TIÊU CHUẨN HOÀN THÀNH
+==================================================
+
+Chỉ bàn giao khi đáp ứng:
+
+[ ] Đã đọc cả hai Global Skills.
+[ ] Đã tích hợp Three.js Scroll Worlds.
+[ ] Đã tích hợp GSAP Motion System.
+[ ] Lenis hoạt động đúng nếu được sử dụng.
+[ ] ScrollTrigger đồng bộ.
+[ ] Không có double scroll authority.
+[ ] Không có double smoothing nghiêm trọng.
+[ ] Camera và world progress đồng bộ.
+[ ] Scroll xuôi hoạt động.
+[ ] Scroll ngược hoạt động.
+[ ] Text reveal hoạt động.
+[ ] UI transition hoạt động.
+[ ] Không có pin lỗi.
+[ ] Không có RAF trùng không cần thiết.
+[ ] Cleanup hoạt động.
+[ ] Responsive đã được kiểm tra.
+[ ] Production build thành công.
+[ ] Browser testing đã thực hiện.
+[ ] Các lỗi nghiêm trọng đã được xử lý.
+[ ] Có báo cáo và bằng chứng.
+
+==================================================
+15. FINAL EXECUTION
+==================================================
+
+BẮT ĐẦU TRIỂN KHAI TRÊN SOURCE HIỆN TẠI.
+
+Không dừng lại ở phân tích.
+
+Không chỉ tạo kế hoạch.
+
+Không chỉ tạo ví dụ demo.
+
+Không chỉ tích hợp hai package rồi tuyên bố xong.
+
+Phải thực sự kết hợp:
+
+THREE.JS = WORLD ENGINE.
+
+GSAP + LENIS = MOTION ENGINE.
+
+UNIFIED SCROLL PROGRESS = SINGLE SOURCE OF TRUTH.
+
+BROWSER QA = FINAL VERIFICATION.
+
+Ưu tiên tính ổn định, chất lượng animation, tính chân thực của thế giới 3D và khả năng vận hành thực tế.
+
+HOÀN THÀNH → KIỂM TRA → TÌM LỖI → SỬA → KIỂM TRA LẠI → BÀN GIAO.
+
+Không được báo PASS nếu chưa có bằng chứng thực tế.

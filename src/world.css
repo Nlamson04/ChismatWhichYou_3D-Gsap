@@ -1,0 +1,290 @@
+@import './story.css';
+#village {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -3;
+  pointer-events: none;
+  visibility: hidden;
+}
+.world-ready #village {
+  visibility: visible;
+}
+.world-ready #home .vista,
+.world-ready #finale .vista,
+.world-ready .wish-tree picture,
+.world-ready .bulbs {
+  visibility: hidden;
+}
+.world-ready #home:before {
+  background:
+    url('/assets/models/hero-x.png') center / 100% 100% no-repeat,
+    url('/assets/models/hero-y.png') center / 100% 100% no-repeat;
+}
+.world-ready #finale:before {
+  background:
+    url('/assets/models/end-x.png') center / 100% 100% no-repeat,
+    url('/assets/models/end-y.png') center / 100% 100% no-repeat;
+}
+.world-ready .magic-pin {
+  background: url('/assets/models/pin-x.png') center / 100% 100% no-repeat;
+}
+.world-ready #symbols {
+  background: url('/assets/models/symbols-y.png') center / 100% 100% no-repeat;
+}
+.world-ready #memories {
+  background: url('/assets/models/parchment.png') center / 100% 100% no-repeat;
+}
+.world-ready #warmth .vista {
+  mask-image: url('/assets/models/cocoa-x.png');
+  mask-size: 100% 100%;
+  opacity: 0.88;
+}
+.world-ready #wish {
+  background: url('/assets/models/evergreen.png') center / 100% 100% no-repeat;
+}
+.world-ready #wish #star {
+  width: clamp(56px, 10vh, 100px);
+  height: auto;
+  overflow: visible;
+}
+.world-ready #star img {
+  opacity: var(--shine, 0);
+}
+.world-ready #star:before {
+  content: '';
+  position: absolute;
+  inset: -8%;
+  border-radius: 100%;
+  border: 1px solid #ffe5a6;
+  box-shadow: 0 0 30px #ffd35d;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.world-ready #star:is(:hover, :focus-visible):before {
+  opacity: 0.85;
+}
+.world-ready #gift {
+  background: url('/assets/models/garnet.png') center / 100% 100% no-repeat;
+}
+.world-ready #gift:before {
+  display: none;
+}
+.world-ready.wrapped .box > img,
+.world-ready.wrapped .top {
+  visibility: hidden;
+}
+.world-ready.wrapped #gift .present {
+  pointer-events: none;
+}
+.hot :is(#wish, #gift) {
+  cursor: pointer;
+}
+#journal-open {
+  border-bottom: 1px solid;
+  color: var(--wine);
+  margin-top: 14px;
+}
+#journal-open svg {
+  transition: transform 0.36s;
+}
+#journal-open:hover svg {
+  transform: translateX(6px);
+}
+#journal {
+  width: min(680px, 94vw);
+  padding: 42px clamp(25px, 5vw, 68px);
+  color: var(--pine);
+  background: var(--paper);
+}
+#journal h2 {
+  font-size: clamp(33px, 4vw, 53px);
+  margin: 14px 0;
+  color: var(--wine);
+}
+#journal p {
+  margin-top: 1.1em;
+}
+#journal .thought {
+  color: var(--wine);
+}
+#route {
+  border-top: 1px solid #eed4a63b;
+  margin-top: 12px;
+  padding-top: 14px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 4px;
+}
+#route strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  grid-column: span 2;
+  color: var(--gold);
+  font-weight: 400;
+}
+#route a {
+  position: relative;
+  font-size: 12px;
+  justify-content: flex-start;
+  transition:
+    color 0.24s,
+    translate 0.34s;
+}
+#route a:hover,
+#route [aria-current] {
+  color: var(--gold);
+  translate: 3px 0;
+}
+#route [aria-current]:before {
+  content: '✦';
+  position: absolute;
+  left: -12px;
+}
+#tools {
+  width: min(315px, 92vw);
+}
+.countdown .eyebrow {
+  font-size: clamp(10px, 0.85vw, 14px);
+  letter-spacing: 0.065em;
+  line-height: 1.8;
+}
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+  .world-ready #home:before,
+  .world-ready #finale:before {
+    background: url('/assets/models/welcome-y.png') center / 100% 100% no-repeat;
+  }
+}
+@media (max-width: 760px) {
+  .world-ready #wish,
+  .world-ready #gift {
+    min-height: 100svh;
+  }
+  .world-ready #finale,
+  .world-ready #warmth {
+    background: transparent;
+  }
+  .world-ready #finale:before {
+    background: url('/assets/models/end-phone-y.png') center / 100% 100% no-repeat;
+  }
+  .world-ready #finale .last {
+    text-shadow: 0 2px 7px #061327;
+  }
+  .world-ready #wish .wish-tree {
+    order: 0;
+  }
+  .world-ready #wish .wish-copy {
+    order: 1;
+  }
+  .world-ready #warmth .vista {
+    mask-image: linear-gradient(black 55%, transparent 98%);
+  }
+  .world-ready #wish {
+    background: url('/assets/models/wish-y.png') center / 100% 100% no-repeat;
+  }
+  .world-ready #gift {
+    background: url('/assets/models/gift-y.png') center / 100% 100% no-repeat;
+  }
+  .world-ready #memories {
+    background: #fff6e6e8;
+  }
+  .world-ready .magic-pin {
+    background: #fff1dbed;
+  }
+  .world-ready .wish-tree,
+  .world-ready #gift .present {
+    height: 43svh;
+    width: min(85vw, 43svh);
+  }
+  .world-ready #gift .present {
+    order: -1;
+  }
+  .world-ready #gift {
+    justify-content: flex-start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #route a,
+  #journal-open svg {
+    transition: none;
+  }
+}
+.world-ready.wrapped .aura {
+  opacity: 0;
+  mix-blend-mode: screen;
+}
+@media (hover: hover) and (pointer: fine) {
+  .hot #gift,
+  .hot #wish,
+  .world-ready #star {
+    cursor:
+      url('/assets/decorations/cursor.svg') 11 11,
+      pointer;
+  }
+}
+@media (min-width: 761px) and (max-aspect-ratio: 9/10) {
+  #wish,
+  #gift {
+    min-height: 100svh;
+  }
+  .world-ready #finale {
+    align-items: flex-end;
+    justify-content: center;
+    text-align: center;
+    padding: 44svh 8vw 13svh;
+  }
+  .world-ready #finale:before {
+    background: url('/assets/models/end-tall-y.png') center / 100% 100% no-repeat;
+  }
+  .world-ready .last {
+    width: 100%;
+  }
+  .world-ready .last p {
+    margin-inline: auto;
+  }
+  .world-ready .last :is(.label, .actions) {
+    justify-content: center;
+  }
+  .world-ready .last .label i:first-child {
+    display: block;
+  }
+}
+/* Keep the gold type and action on independent compositor layers, so the
+   browser can reuse their raster when the camera returns to the station. */
+@media (min-width: 981px) and (prefers-reduced-motion: no-preference) {
+  html.world-ready:not(.quiet) :is(.hero-copy .mask, .hero-copy p, .hero-copy .primary, #home .footnote) {
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+  html.world-ready:not(.quiet) .print figure {
+    will-change: transform, opacity, clip-path;
+    backface-visibility: hidden;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.quiet) :is(.print, .print figcaption, .print figure:before) {
+    will-change: transform;
+  }
+}
+/* Keep rotated borders, photo and caption in separate stacking contexts.
+ * Only the parent mask and transform move while the print comes into view. */
+.print,
+.print figure {
+  isolation: isolate;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.quiet) .print figure div {
+    will-change: opacity;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.quiet) .scenes figure {
+    isolation: isolate;
+  }
+  html:not(.quiet) :is(.scenes figcaption, .scenes picture) {
+    will-change: transform;
+    backface-visibility: hidden;
+  }
+}

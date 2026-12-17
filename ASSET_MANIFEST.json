@@ -1,0 +1,1187 @@
+{
+  "title": "Christmas with You 2026",
+  "privacy": "Local only. Never publish personal media without permission.",
+  "fonts": [
+    "Be Vietnam Pro",
+    "Great Vibes",
+    "Cormorant Garamond"
+  ],
+  "fontSource": "Local @fontsource subsets via Vite. See public/licenses.",
+  "scripts": [
+    "scripts/atelier.mjs",
+    "scripts/images.mjs",
+    "scripts/symbols.mjs",
+    "scripts/personal.mjs",
+    "blender/extra/00_core.py",
+    "blender/extra/10_town.py",
+    "blender/extra/20_forest.py",
+    "blender/extra/30_train.py",
+    "blender/extra/40_finish.py",
+    "blender/extra/50_export.py",
+    "blender/gift.py",
+    "blender/export.py"
+  ],
+  "files": [
+    {
+      "path": "public/assets/audio/christmas.mp3",
+      "bytes": 3865736,
+      "sha256": "c922f4f98278e4fc5b883d18330b349deeeccefcb82401417d616cf2b284fcb3",
+      "source": "All I Want For Christmas Is You.mp3 supplied by the owner. Private use only. Public rights unverified."
+    },
+    {
+      "path": "public/assets/decorations/bells.webp",
+      "bytes": 191762,
+      "sha256": "f28650dff73d4421bb2e03f18568ba3be2891f7e7f14ec09c367cb033fc09c1e",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/bokeh.svg",
+      "bytes": 300,
+      "sha256": "4eee03bc507b15f8ed7b4a9577af48246a11892e41282a32be42693bc1f63499",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/cake.webp",
+      "bytes": 159028,
+      "sha256": "68abd5810e9d912620e2ae01a74aaa24676e784547abb514d95ebb1eb6ddfe89",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/candy.webp",
+      "bytes": 87820,
+      "sha256": "6763987df6dbd7a18e1e68d2dfcb29638bd46246827a67d921e975132f51a8d1",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/cookie.svg",
+      "bytes": 354,
+      "sha256": "be847bc59c8ef82850499b372c2658c722d95003d9a9488ba21186fc93e75d5d",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/cursor.svg",
+      "bytes": 459,
+      "sha256": "a2b60a61f317d1d3218519f0f34b659557bb3b013cb93ed1491fd3725638d383",
+      "width": 22,
+      "height": 22,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/fairy-light.svg",
+      "bytes": 372,
+      "sha256": "3718696aca4113c70821e98b1142934104b20b8047dfda3e4964246e11b77359",
+      "width": 100,
+      "height": 100,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/gift-base.png",
+      "bytes": 417337,
+      "sha256": "2eba36a91609b02211ce071ba1eae9176dde544764eb95b0bacfb1f2ad0832a1",
+      "width": 768,
+      "height": 768,
+      "hasAlpha": true,
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "public/assets/decorations/gift-bow.png",
+      "bytes": 228028,
+      "sha256": "7ada5cf3af72eae85a4d7cbc95c1620a60e89ad88db5b55ca0fd9ac94c5c3636",
+      "width": 768,
+      "height": 768,
+      "hasAlpha": true,
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "public/assets/decorations/gift-lid.png",
+      "bytes": 294801,
+      "sha256": "96e90a83a2ca0db5baef9baf4c69393c7bdca55c1c6535ae39ef9bd0d887b644",
+      "width": 768,
+      "height": 768,
+      "hasAlpha": true,
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "public/assets/decorations/gold.svg",
+      "bytes": 498,
+      "sha256": "dca9752ec39c11f81ad097306664be0f7ed061966df4b57ebae0498e91015945",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/logo.svg",
+      "bytes": 479,
+      "sha256": "93bc0e2965b8cbf2af201046a4adba5982e4989a2fd9dcad8f630ee73c4740d0",
+      "width": 52,
+      "height": 63,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/nativity.webp",
+      "bytes": 175724,
+      "sha256": "709e3d2c097f042759a44a4427304ad484cba3929469867902e77e0e417f7ce8",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/pine.svg",
+      "bytes": 3804,
+      "sha256": "875cc489ed6835d06a556b68500d5976bfddf33c48eacc1751d0a5dfa9c1655d",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/red.svg",
+      "bytes": 498,
+      "sha256": "b59e2182a861f50e3a6b2f83d3b45bcba52cab62922eb1c3017b19aae2d86fb1",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/ribbon.svg",
+      "bytes": 292,
+      "sha256": "972dd5739ea48e209786927db76dde444b90da231ca5d40b67f83af16935023f",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/santa.webp",
+      "bytes": 142722,
+      "sha256": "a8dc9ca4bd92e4bf4209b98b0537522979fee6dd0f45f210ce7b2a51b8717ecd",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/seal.svg",
+      "bytes": 518,
+      "sha256": "f79012b199e01c8c4e88c74b5a98032a5e65dc6a57519d5c5176fcf819761c92",
+      "width": 100,
+      "height": 100,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/snowflake.svg",
+      "bytes": 840,
+      "sha256": "ce345dee60db5e0d3973b7434fe135fd5a31324ea68a0f9459f007bb870d1dae",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/sparkle.svg",
+      "bytes": 145,
+      "sha256": "c2f09c67c884261b5b2c1e9e4394184d4f14de01e9cef67302d433d501304e1a",
+      "width": 120,
+      "height": 120,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/star.svg",
+      "bytes": 436,
+      "sha256": "6a8dceee82095cb79d14776571e19f54f8cae34d8951610a80b04997a0dd65a8",
+      "width": 100,
+      "height": 100,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/star.webp",
+      "bytes": 164928,
+      "sha256": "5cd102841b95523a18cc6c1204b1fac052710a3df815564a2a1b5f06217603c3",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/stocking.webp",
+      "bytes": 130116,
+      "sha256": "61124d7864afd54d0519679d33faa80996cfc0adf5645ce17d1c5bb5ddee2e42",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/tree-fade.svg",
+      "bytes": 408,
+      "sha256": "bf88a1792a2966429501c42db979148714c527d146fbd281c001eceb8f7aef05",
+      "width": 100,
+      "height": 100,
+      "hasAlpha": true,
+      "source": "Project SVG artwork"
+    },
+    {
+      "path": "public/assets/decorations/tree.webp",
+      "bytes": 130038,
+      "sha256": "ac74b7d83dc2177dd092a7a52242e6af9d3e966fc2a2f9deb85bcabd3a218a9c",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/decorations/wreath.webp",
+      "bytes": 190334,
+      "sha256": "5d983fb8321f138a2743b8a970377ad631bd9d25884d8559faefaea5fae38eb7",
+      "width": 700,
+      "height": 700,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/christmas-finale.webp",
+      "bytes": 306490,
+      "sha256": "818833389c9725fa896408f4ab82ea463ae834091654e1949d66e9f5543dd4bb",
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/christmas-gift.webp",
+      "bytes": 201136,
+      "sha256": "f1fff68e704d324ecea67058c51cbbf5305d2a558ef59c643cbda9e69e4bb055",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/christmas-street.webp",
+      "bytes": 468096,
+      "sha256": "3046d1ef51f8f139ec8abb0e3acce9ee07143dd6a82f3d056d9244ef02f777c3",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/christmas-tree.webp",
+      "bytes": 321118,
+      "sha256": "ae8e42d41599647a5f61e0303d368217a8e84b1f47941fc78ff8c495cddadba0",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/christmas-village.webp",
+      "bytes": 379656,
+      "sha256": "a4ae4eb0ef0eb37628ba9777840182daad3394009c59a7a15fec67b505cdd578",
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/cozy-christmas.webp",
+      "bytes": 269084,
+      "sha256": "8e0a334c7eabb0165e2227b19a323f2ec4927afd6053dd145a1a885a23eed6a5",
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/love-letter.webp",
+      "bytes": 275664,
+      "sha256": "b7504e59c816f7e8876a27162503f933a62445dbfd866d3e645c354ccf68bf70",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/nativity.webp",
+      "bytes": 268326,
+      "sha256": "14b3d89298f487ed1acf576191e0e2cf5f4fbcc515892aa4b93c91ff7cc1ec32",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-christmas-finale.webp",
+      "bytes": 101918,
+      "sha256": "a6b59b92d514f2239ee6d0991659af0982603e3e45c74e1d25430c0bbd00cac2",
+      "width": 900,
+      "height": 507,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-christmas-gift.webp",
+      "bytes": 82290,
+      "sha256": "aaad18c996a9d58177d9cd2e0e75457e6b73c3ded680f85305ebbdfc292eb18f",
+      "width": 900,
+      "height": 600,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-christmas-street.webp",
+      "bytes": 300798,
+      "sha256": "c799726277901101466529d8c62f6151378a45a6fa133c3a228a2dc6d6d183d8",
+      "width": 880,
+      "height": 1100,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-christmas-tree.webp",
+      "bytes": 199402,
+      "sha256": "9f61bba44e5e29ea389c01be84033576201fa2374b5e9b7cbab9fd7fc540ae4e",
+      "width": 880,
+      "height": 1100,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-christmas-village.webp",
+      "bytes": 99986,
+      "sha256": "eea0b2ceafab68c6cba0a455783d96a9dfce830060b679f55851f0fa47f3e656",
+      "width": 900,
+      "height": 507,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-cozy-christmas.webp",
+      "bytes": 87912,
+      "sha256": "6f618232c7a8441d53e212698674069605ecaae009e2f655ddf735a955debc1b",
+      "width": 900,
+      "height": 507,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-love-letter.webp",
+      "bytes": 164268,
+      "sha256": "0e708b07868f26b3c796dfa1f1f4d2822bc1706cea6e4dc568256a8ed948468a",
+      "width": 880,
+      "height": 1100,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/images/small-nativity.webp",
+      "bytes": 161116,
+      "sha256": "a62faa52a22b33681b17f4a287e2976e7f259e0c40340deeb77e1f2f9edf4076",
+      "width": 880,
+      "height": 1100,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "public/assets/models/caption-y.png",
+      "bytes": 495,
+      "sha256": "be3f29e4eb6af7b73a04b3311aa7d65b061156034beb80f8dc18124e9140c37c",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/cocoa-x.png",
+      "bytes": 613,
+      "sha256": "db5845d63006aa1402391aa88db15cbdf67a340c7361fcb374d3142432fc29c4",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/end-phone-y.png",
+      "bytes": 975,
+      "sha256": "ee74e19946adc43cceec734fecc7d7746ef9be6fe4b1845a811bc6512583ed3b",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/end-tall-y.png",
+      "bytes": 906,
+      "sha256": "8f592ec36afdb763631d0e0027d987eda76ccf0071358e709c0b08bd115816e8",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/end-x.png",
+      "bytes": 592,
+      "sha256": "ef58c87564f6650e7edbb41ff8d4dab5306b241cb7fc4cde0e8ccdaf3396f042",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/end-y.png",
+      "bytes": 547,
+      "sha256": "040d52a03f3ca86309a5df2f51f1ed4e1dcfa053e1f7bf8a13ec05f6e4fa74aa",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/evergreen.png",
+      "bytes": 623,
+      "sha256": "165c0a263077734b8522a61d40712fe89167663dabdbb1c14bc3a0620d072230",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/fiber.png",
+      "bytes": 2415163,
+      "sha256": "bd6406ab02aa80d080a8098b96b054ffbc5cc8a2b12c8c257541962a916074b2",
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": false,
+      "source": "Linear packed wood, silk and gold data from local Poly Haven CC0 materials, via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/fire-x.png",
+      "bytes": 563,
+      "sha256": "dcf0477c754e39368e230b05706dee90dcfa50f266aaeed72bf712129d8f31aa",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/fire-y.png",
+      "bytes": 658,
+      "sha256": "d272503987568d11765ad3ea20c88930a484f3f8896aa223cb15f6a6a353124d",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/garnet.png",
+      "bytes": 674,
+      "sha256": "ecd52679c9d1727472845942b08bf14fe1cea664a3dbf02b96aef27f0c4921ad",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/gift-y.png",
+      "bytes": 968,
+      "sha256": "7c031854b836f71ef53dc9ec6ccb2b2cd0df969228eaae9764bec181adc177a7",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/hero-x.png",
+      "bytes": 610,
+      "sha256": "07629e63d1fc71c9c3355f71519eff7a843bc8fc4f334c8cda451522194699d4",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/hero-y.png",
+      "bytes": 688,
+      "sha256": "bf61b78ac287358b673e03386d3ea4cb3d01f14859542d8fd6526d041fe57588",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/parchment.png",
+      "bytes": 651,
+      "sha256": "f3972450170155ecbba23f0e224df459916447786923e557c76ababc6a6cd7c9",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/pin-x.png",
+      "bytes": 557,
+      "sha256": "2cd40709697c37b7adbb3ec88cf8d1806acb730f8d091b1ab4cf57fe0893b4a8",
+      "width": 2048,
+      "height": 1,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/present.glb",
+      "bytes": 942012,
+      "sha256": "5af527509a4bb1dece88f5a1eb65760813a06d56aeef9b2f034c04eb6105c7a2",
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "public/assets/models/ribbon.png",
+      "bytes": 17405,
+      "sha256": "6adfb2372e743368a950f1b1904383377e60b161840589078cadfbfb2be23d17",
+      "width": 512,
+      "height": 512,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/satin.png",
+      "bytes": 17273,
+      "sha256": "f853f8da2e38605c267c5d206f444072bbc72e8c6c4cfbcc0b74a634e84f357f",
+      "width": 1024,
+      "height": 256,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/sprays.png",
+      "bytes": 887564,
+      "sha256": "15fb70c39e7f130a8a0a3cbfd8afe9d5630ed65cc6205a42cfd5d7fb0dd2a1ae",
+      "width": 1024,
+      "height": 1024,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/symbols-y.png",
+      "bytes": 311,
+      "sha256": "98b5c0c3395838e1e418d6a037291578ee319f13e9ea733c8c2e8ebb13bf294d",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/veille.glb",
+      "bytes": 3776140,
+      "sha256": "23355b2bcf695273c2bf8abe99d31471f8664e10d77c4adb4f340d0e5dbd5846",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "public/assets/models/washi.png",
+      "bytes": 2543,
+      "sha256": "9783f9880c1fba1a3149131e46e3f49488fc91480a6a07614c711123e1118771",
+      "width": 864,
+      "height": 96,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/welcome-y.png",
+      "bytes": 926,
+      "sha256": "f19289cfd977f51606cbdc46ca70098b07957259b9bee78a7f6dcd25d8cb082d",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/models/wish-y.png",
+      "bytes": 714,
+      "sha256": "f77035028e49248125b38eba624f2b7d6e2742aa91f11d13d84ce0081bfef905",
+      "width": 1,
+      "height": 2048,
+      "hasAlpha": true,
+      "source": "Local ribbon SVG, procedural needle atlas, colour ramps and tape via scripts/atelier.mjs"
+    },
+    {
+      "path": "public/assets/photos/photo-01.webp",
+      "bytes": 275876,
+      "sha256": "ee66003f244521b7363d57f6ab288517f27c020b3dba0565b51cd1b59886b76a",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-02.webp",
+      "bytes": 202342,
+      "sha256": "55444af72141a0d68a90c3ecb360a8ca7a633e91d937a68625c4d95291bb8540",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-03.webp",
+      "bytes": 198254,
+      "sha256": "852b933967dbc0f6d2e17e388fb708be43313ba7224c40668814abb0aef2888c",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-04.webp",
+      "bytes": 119886,
+      "sha256": "24e776ab6db5f4d4f12a0917e5a3bbf91e36bdd9cf7932ed7a97b01b705441c1",
+      "width": 722,
+      "height": 1282,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-05.webp",
+      "bytes": 163060,
+      "sha256": "419a7d00c5ae8d082d93e2d114a8713b978e07e12aa4c066dccd06e6c1362628",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-06.webp",
+      "bytes": 153956,
+      "sha256": "9750a494cbad7506234c0e5c289c870408bf35786b7ed3be1a5c3ab42b8ceb29",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-07.webp",
+      "bytes": 104102,
+      "sha256": "1631e2c403eb06edaf94d71d1507b378705fb541f0cdb0342ff8153f1a3e02ff",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-08.webp",
+      "bytes": 416548,
+      "sha256": "7eb6fb87d62d93b15fdcbd8b242e1d7bd3551cb85a33b31cb518f3aec9b6e22e",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-09.webp",
+      "bytes": 201988,
+      "sha256": "8490217df1bdf1476529f65091f38949aba8e7f005bbf48c07935c96c1883624",
+      "width": 831,
+      "height": 1800,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-10.webp",
+      "bytes": 118774,
+      "sha256": "802303692a895c15078d788fd051a357f92cebf110002f952b8d49d015f1aefe",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-11.webp",
+      "bytes": 205688,
+      "sha256": "abfffea748fe6332af744dd1e666ab689343f137eb9b8c55d6692df9c91ed963",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-12.webp",
+      "bytes": 72484,
+      "sha256": "b8400a99153dd7fbc17c11203b7fdc11e084bd611708a3861af67649c8a46767",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-13.webp",
+      "bytes": 303220,
+      "sha256": "aeae14563aadf4a31a1eab34e16f0fd5885920252ece87725f9d3724929cfeb9",
+      "width": 988,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-14.webp",
+      "bytes": 359686,
+      "sha256": "4d1ed8cc021e4bcddb2689c2bb09f6df04066327a7f0a6bcf71e3468025f1581",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-15.webp",
+      "bytes": 126226,
+      "sha256": "3a7ee9603c265d29e14d3f2bc3473566b0f43ed57a4ac8936b99f72092569418",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/photo-16.webp",
+      "bytes": 94106,
+      "sha256": "0dd10c7f5e8dd378e0f6651fc00eeb1174bd67e2fbceb8daeb81cf5ee8f0eb62",
+      "width": 960,
+      "height": 1280,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-01.webp",
+      "bytes": 158012,
+      "sha256": "f12240db159f24d2dcfef79e06c1442e57539a83711948c817679f2545ded5fe",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-02.webp",
+      "bytes": 114056,
+      "sha256": "70d9a17480c8c7b5d5df77c7ac30eeae37c89715a756a8cbfcb015eefd78eb57",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-03.webp",
+      "bytes": 94356,
+      "sha256": "7f7aa4c69e5fca7c2c54b4a4119467274ff140aded7a3985827062b323aed9b0",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-04.webp",
+      "bytes": 59390,
+      "sha256": "e2320a61a205a103fc8722682729b1815e743ca0ee4d2988ec4e0ab45e6334ef",
+      "width": 507,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-05.webp",
+      "bytes": 82776,
+      "sha256": "d411cbd2e148b8796346678313f26a258c1688bd0485921886fa18d1817dab52",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-06.webp",
+      "bytes": 84142,
+      "sha256": "872738a17385931a01b42ae1b982c0fed0e25738500831467331df54f0903be1",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-07.webp",
+      "bytes": 57908,
+      "sha256": "93fde84c6bf7d03829fa6ece5bb4715115be7382e0960034eb80dd2cbbe60832",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-08.webp",
+      "bytes": 222782,
+      "sha256": "7040beca418eab35cd1dd8d35f1f9cd2ff23841474ef2bddddc411ba1f861a90",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-09.webp",
+      "bytes": 71996,
+      "sha256": "8e30b0b66375e7964f09eee8751d07a3543c4c9e4d9eab51723ed5a946577722",
+      "width": 415,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-10.webp",
+      "bytes": 63604,
+      "sha256": "49c6e555ee31d5bcce062487b6d691e122c185fd38f8ae2110a6b19908acea16",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-11.webp",
+      "bytes": 106966,
+      "sha256": "cfb838184823982c29bafb2f343a382822a9a4013dd7b624955b5e44297152c9",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-12.webp",
+      "bytes": 39466,
+      "sha256": "a6149286233c6a91496a2090d6485828e803c2512d696eb899651bd9b28a2622",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-13.webp",
+      "bytes": 149424,
+      "sha256": "ac6529abde4e6dbab2d88ede4cb2a94f69a672a5f93ccb50b762f13bf12aa0cd",
+      "width": 680,
+      "height": 881,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-14.webp",
+      "bytes": 187186,
+      "sha256": "cc464b4f8b5e0b25156a9be6951e9148a72f62c2df78504de600024d557ca0ce",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-15.webp",
+      "bytes": 66096,
+      "sha256": "b0311aba6880ff5c3978e70847c1a2ff371f47baf248c294502452bdc1041839",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/assets/photos/thumb-16.webp",
+      "bytes": 50944,
+      "sha256": "5412925dbb0cec66c1c14dfc7e9717085ce23c92ec0f6d6c9e72bdcf4519ab20",
+      "width": 675,
+      "height": 900,
+      "hasAlpha": false,
+      "source": "Personal photographs supplied by the owner, private use. Local WebP copy without EXIF."
+    },
+    {
+      "path": "public/licenses/be-vietnam-pro.txt",
+      "bytes": 6476,
+      "sha256": "0bd4db1cda123af9d91794b0f98324b7d7d81aef0fcaf78c433160153f2c6f25",
+      "source": "Local npm package license"
+    },
+    {
+      "path": "public/licenses/cormorant-garamond.txt",
+      "bytes": 4504,
+      "sha256": "732f37009943e7f4378cf37113c9bcc4716af002a8583511aa91ed5d37683e73",
+      "source": "Local npm package license"
+    },
+    {
+      "path": "public/licenses/great-vibes.txt",
+      "bytes": 4398,
+      "sha256": "75368fe8ff3eafefaf6d086a8b6c47c5d561bf029c34e2b089607820fc68fead",
+      "source": "Local npm package license"
+    },
+    {
+      "path": "public/licenses/lenis.txt",
+      "bytes": 1088,
+      "sha256": "7d1896b31f2eed9f286b05faca067c4e35b2f109ae7c4ed5105220e2d2820228",
+      "source": "Local npm package license"
+    },
+    {
+      "path": "public/licenses/three.txt",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "source": "Local npm package license"
+    },
+    {
+      "path": "blender/Christmas-present.blend",
+      "bytes": 164145,
+      "sha256": "7e19953fb5c614eebd68b31d89d97ac7ef09f7cd0b70976d5809d0d9580a805f",
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "blender/export.py",
+      "bytes": 1148,
+      "sha256": "4b86a2b7da60a390cbaab07fd898084b7e533950c6446c29a49189e4a1d95976",
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "blender/extra/00_core.py",
+      "bytes": 4984,
+      "sha256": "decb361f67450217111a9ff4929bd7c2cf125b67cf8fa154bd506e9e28b92f71",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/10_town.py",
+      "bytes": 5716,
+      "sha256": "4d955b56a541bb71d277b96431545c656714903a5966a7b649fef1e27d475841",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/20_forest.py",
+      "bytes": 4820,
+      "sha256": "ebe46047713f6a2138963ad3c480c2bb1f30c0cd9f591f936f32536908d6130e",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/30_train.py",
+      "bytes": 3191,
+      "sha256": "5d6d873f1853ff1e4b93f37c98074180d93510c739cd049886dd78a09052a2b3",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/40_finish.py",
+      "bytes": 1184,
+      "sha256": "f5c44924fa8646ac69241d73e038eb1a555d51a9985c064c5f62d628e7bc9cec",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/50_export.py",
+      "bytes": 992,
+      "sha256": "b4a85f4777acbec6fb51d83751b18a0dbe86468d31b39cb543fe8ed4ed82f99c",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/Chalet.png",
+      "bytes": 659339,
+      "sha256": "be87fb3db0888926e2374e4d4190ce0a75d0158226f4a8a12c690dd5dee6a5e9",
+      "width": 800,
+      "height": 800,
+      "hasAlpha": true,
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/Veille.blend",
+      "bytes": 4842397,
+      "sha256": "5b01145c048b9ab3c1751652518fd4c3842c0ea324ded07d5bedfb7797574b51",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/extra/Veille.glb",
+      "bytes": 3776140,
+      "sha256": "23355b2bcf695273c2bf8abe99d31471f8664e10d77c4adb4f340d0e5dbd5846",
+      "source": "Extra library, custom geometry in Blender 5.3.1 via MCP. Two open meshes are intentional foliage ribbons."
+    },
+    {
+      "path": "blender/gift.py",
+      "bytes": 5270,
+      "sha256": "4f828808bf743c2003b2db57293f01c9a2cb8ed2e698b13cb845a63d6de98e30",
+      "source": "Original CY26_Atelier model and render, Blender 5.3.1"
+    },
+    {
+      "path": "references/christmas-finale.png",
+      "bytes": 2758530,
+      "sha256": "a410620f89bb655ea4e2dd24061d857f819ff8c6cfd37aac87ce42e82447eac9",
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/christmas-gift.png",
+      "bytes": 2354037,
+      "sha256": "17dd5b8949d54f3867d2a8ca3c4b167378b4e2e0db56bf9a552749181a59a8d5",
+      "width": 1536,
+      "height": 1024,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/christmas-street.png",
+      "bytes": 3392255,
+      "sha256": "f795389e4fd99089e0f5d2f521966c7865e854d24c0ea38060866798d9416762",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/christmas-tree.png",
+      "bytes": 2800480,
+      "sha256": "0b3c552c20d60b791f9a074fcc89ac0c7ce42c33892a836ac3ac374c6e3dbbed",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/christmas-village.png",
+      "bytes": 2674318,
+      "sha256": "0f26040d4cead93e22f128e868e92222e48544e9b94cd65496f5a97852052c64",
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/cozy-christmas.png",
+      "bytes": 2631029,
+      "sha256": "f721c15df9a5d4f49c600e0559f6c14124c952eecc9345ecf44f8204d76cfce6",
+      "width": 1672,
+      "height": 941,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/love-letter.png",
+      "bytes": 2861136,
+      "sha256": "1df2610cf33fb8c318275db136fb1afb3635fa73d4a0b1288485e454ade5306e",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/nativity.png",
+      "bytes": 2669848,
+      "sha256": "50fa0bb51710ef84dc0c30288deb18b77f025d01c80d5bb5ecde85dd8a0a5a4a",
+      "width": 1122,
+      "height": 1402,
+      "hasAlpha": false,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/prompts.json",
+      "bytes": 5946,
+      "sha256": "dbba75db69be91e2d600c9cbcfb5fb670fed410a1d07a83456833c4df42804d6",
+      "source": "Image generation prompts"
+    },
+    {
+      "path": "references/symbols.json",
+      "bytes": 6305,
+      "sha256": "54da72ade3f8a7377cbd1eeda1bc11fd8a4642bb6b12b75e9b24b8bb7dd88e3a",
+      "source": "Image generation prompts"
+    },
+    {
+      "path": "references/symbols/bells.png",
+      "bytes": 2922685,
+      "sha256": "a9b5fce0d0581f00be2081390af123b674ab8938378918ad17a3c50fb0eeb81d",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/cake.png",
+      "bytes": 2588309,
+      "sha256": "a1630d3d84c17e7963c04510f6aeb4486a9790aad4b4a2c1d96201ffe3d3c7db",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/candy.png",
+      "bytes": 1314580,
+      "sha256": "d7dc7c2476674986577cf600c028e63848f3c54212c764e391f249efc2ac29a8",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/nativity.png",
+      "bytes": 2884701,
+      "sha256": "b429a5ceb9492241cec332d2eba96d3ec9057784a1a849eff71150416f08b5c3",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/santa.png",
+      "bytes": 2342601,
+      "sha256": "954c8b3c7ae9ceb1e0348bdcd4987897bee378672c7b61d62937cc2e1521945a",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/star.png",
+      "bytes": 2369980,
+      "sha256": "84a7120dd03a8c4f5d1d3d1b597dc7fd7122aadc07a76980b65d6c85d7e939bf",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/stocking.png",
+      "bytes": 1941099,
+      "sha256": "fc8b92c7450ddb83c27d526da3d571b46e2dd7f6320d80cd34568a18700528be",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/tree.png",
+      "bytes": 1857369,
+      "sha256": "b2defd9adfeebfc557d0264d6fdeba76065ef75954f3f0f573e19ad0f132532d",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    },
+    {
+      "path": "references/symbols/wreath.png",
+      "bytes": 2932689,
+      "sha256": "4de9900b3df72e754b0c30031a6d8a4d070896060cf2af09a3c374608d1f49dd",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "source": "ImageGen original Christmas artwork or local WebP conversion"
+    }
+  ]
+}

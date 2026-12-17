@@ -1,0 +1,739 @@
+@media (max-width: 1130px) {
+  :root {
+    --head: 76px;
+  }
+  header {
+    padding-inline: 3vw;
+  }
+  .brand {
+    font-size: 24px;
+  }
+  #music {
+    padding-inline: 14px;
+  }
+  .magic-copy,
+  .words,
+  .wish-copy,
+  .gift-copy {
+    width: 41vw;
+  }
+  .hero-copy {
+    width: 56vw;
+    margin-left: -3vw;
+  }
+  .caps {
+    font-size: 5.48vw;
+  }
+  .handwriting {
+    font-size: 9vw;
+  }
+  .hero-intro {
+    max-width: 45vw;
+  }
+  .primary {
+    gap: 11px;
+  }
+}
+@media (max-width: 980px) {
+  :root {
+    --head: 72px;
+  }
+  #settings {
+    margin-right: 0;
+  }
+  header {
+    padding-inline: 5vw;
+  }
+  .long {
+    display: none;
+  }
+  .strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .album {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 7vw 5vw;
+  }
+  .print figcaption {
+    font-size: clamp(17px, 2.85vw, 24px);
+  }
+  .countdown {
+    padding-inline: 6vw;
+  }
+  .clock span {
+    width: 9vw;
+  }
+  .magic-pin {
+    gap: 3vw;
+    padding-inline: 6vw;
+  }
+  .scenes {
+    width: 43vw;
+    gap: 10px;
+  }
+  .scenes figure {
+    height: 30vh;
+  }
+  #wish,
+  #gift {
+    padding-inline: 6vw;
+  }
+  .wish-tree {
+    width: 43vw;
+  }
+  .present {
+    width: 45vw;
+  }
+  .last {
+    width: 57vw;
+  }
+  .actions {
+    gap: 8px 16px;
+  }
+  .actions button {
+    font-size: 13px;
+  }
+}
+@media (max-aspect-ratio: 9/10) and (min-width: 761px) {
+  #home {
+    align-items: end;
+    padding-bottom: 14vh;
+  }
+  .hero-copy {
+    width: 82vw;
+    margin: 0 auto;
+  }
+  .hero-intro {
+    max-width: 65vw;
+  }
+  .caps {
+    font-size: 8vw;
+  }
+  .handwriting {
+    font-size: 13.5vw;
+  }
+  #home .vista img {
+    object-position: 91% 50%;
+  }
+  #home:before {
+    background: linear-gradient(180deg, #06132533, #07142a0d 20%, #07193287 42%, #021022ed 90%);
+  }
+  .magic-pin,
+  #wish,
+  #gift {
+    min-height: 83svh;
+  }
+  .scenes figure {
+    height: 25vh;
+  }
+}
+@media (max-width: 760px) {
+  :root {
+    --head: 67px;
+    --edge: 6vw;
+    font-size: 14px;
+  }
+  .brand {
+    gap: 6px;
+    font-size: 22px;
+  }
+  .brand img {
+    width: 29px;
+  }
+  header {
+    padding: 0 4vw;
+  }
+  #music {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    min-height: 42px;
+    padding: 0;
+  }
+  #music span {
+    position: absolute;
+    clip-path: inset(50%);
+    overflow: hidden;
+    width: 1px;
+    height: 1px;
+  }
+  .controls {
+    gap: 1px;
+  }
+  .controls svg {
+    width: 20px;
+  }
+  #home {
+    align-items: flex-end;
+    padding: 36svh 4.8vw max(13.7svh, 86px);
+    min-height: 100svh;
+  }
+  #home .vista img {
+    object-position: 89% 50%;
+  }
+  #home .vista {
+    height: 87%;
+    mask-image: linear-gradient(black 53%, transparent 99%);
+  }
+  #home:before {
+    background: linear-gradient(
+      180deg,
+      #061529a8,
+      transparent 18%,
+      #07193324 29%,
+      #051427b8 49%,
+      #071526e8 80%,
+      #0b192b 100%
+    );
+  }
+  .hero-copy {
+    margin: 0 auto;
+    width: 100%;
+  }
+  .year {
+    font-size: clamp(17px, 4.3vw, 23px);
+    margin-bottom: 13px;
+  }
+  .caps {
+    font-size: 8.8vw;
+    letter-spacing: 0.008em;
+  }
+  .handwriting {
+    font-size: clamp(58px, 16.3vw, 98px);
+    margin: 0.03em -0.18em 0;
+  }
+  .hero-intro {
+    max-width: 94%;
+    font-size: clamp(13px, 3.47vw, 17px);
+    line-height: 1.73;
+    margin-top: 1.25vh;
+  }
+  .hero-intro p + p {
+    margin-top: 5px;
+  }
+  .primary {
+    min-height: 52px;
+    margin-top: 24px;
+    padding: 0 21px;
+    gap: 12px;
+    font-size: 13.5px;
+  }
+  .primary svg {
+    width: 20px;
+  }
+  .footnote {
+    bottom: max(1.8svh, env(safe-area-inset-bottom));
+    left: 5vw;
+    right: 5vw;
+  }
+  .date {
+    font-size: 9px;
+    letter-spacing: 0.09em;
+    gap: 5px;
+  }
+  .date i {
+    width: 14px;
+  }
+  .begin {
+    gap: 6px;
+    flex-direction: column;
+    font-size: 10px;
+  }
+  .mouse {
+    height: 24px;
+    width: 15px;
+  }
+  #snow-quick {
+    font-size: 11px;
+    gap: 6px;
+  }
+  .countdown {
+    flex-direction: column;
+    text-align: center;
+    gap: 23px;
+  }
+  .countdown .eyebrow {
+    justify-content: center;
+  }
+  .clock span {
+    width: 20.5vw;
+  }
+  #season {
+    font-size: clamp(28px, 7.25vw, 38px);
+  }
+  .magic-pin,
+  #gift,
+  #wish {
+    flex-direction: column;
+    text-align: center;
+    gap: 38px;
+    padding: 92px 7vw 68px;
+    justify-content: center;
+    min-height: auto;
+  }
+  .magic-copy,
+  .words,
+  .gift-copy,
+  .wish-copy,
+  .last {
+    width: 100%;
+  }
+  .magic-copy .label,
+  .words .label,
+  .gift-copy .label,
+  .wish-copy .label,
+  .last .label {
+    justify-content: center;
+  }
+  .magic-copy .label i:first-child,
+  .words .label i:first-child,
+  .gift-copy .label i:first-child,
+  .wish-copy .label i:first-child,
+  .last .label i:first-child {
+    display: block;
+  }
+  .label {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    gap: 12px;
+    margin-bottom: 19px;
+  }
+  .label i {
+    width: 27px;
+  }
+  h2,
+  .symbols-title h2 {
+    font-size: clamp(37px, 10.5vw, 55px);
+  }
+  .thought {
+    font-size: 24px;
+    margin-top: 0.9em;
+  }
+  h2 + p,
+  h2 + .magic-message > p:first-child {
+    margin-top: 1.4em;
+  }
+  .scenes {
+    width: 100%;
+    grid-template-columns: 1fr;
+    gap: 21px;
+  }
+  .scenes figure {
+    height: 60vw;
+    max-height: 360px;
+    border-radius: 0;
+  }
+  .scenes figure:nth-child(2),
+  .scenes figure:nth-child(3) {
+    height: 83vw;
+    max-height: 490px;
+  }
+  .scenes figcaption {
+    font-size: 13px;
+    padding: 30px 15px 14px;
+  }
+  .symbols-pin {
+    padding: 88px 0 72px;
+  }
+  .symbols-title {
+    padding-bottom: 32px;
+  }
+  .strip {
+    grid-template-columns: 1fr;
+    gap: 39px;
+    padding-inline: 9vw;
+  }
+  .strip article img {
+    height: clamp(195px, 52vw, 286px);
+  }
+  .strip small {
+    margin: 10px 0;
+  }
+  .strip article p {
+    font-size: 14px;
+  }
+  .photo-scene {
+    min-height: 100svh;
+    align-items: flex-end;
+    padding: 48svh 7vw 11svh;
+    text-align: center;
+  }
+  #warmth:before {
+    background: url('/assets/models/fire-y.png') center / 100% 100% no-repeat;
+  }
+  #warmth .vista,
+  #finale .vista {
+    height: 80%;
+    top: -4%;
+  }
+  #warmth .vista img {
+    object-position: 72% center;
+  }
+  #warmth {
+    background: #1a0c08;
+  }
+  .fire {
+    background: radial-gradient(circle at 67% 34%, #ff953233, transparent 17%);
+  }
+  #memories {
+    padding: 86px 5vw 72px;
+  }
+  .album {
+    gap: 32px 4.6vw;
+  }
+  .album-note {
+    max-width: 307px;
+    margin: 18px auto 32px;
+  }
+  .print figcaption {
+    font-size: clamp(16px, 4vw, 24px);
+    min-height: 4.1em;
+  }
+  .print figure:before {
+    height: 18px;
+  }
+  .print {
+    align-self: start;
+  }
+  .wish-tree {
+    width: min(86vw, 47svh);
+    order: 2;
+  }
+  .wish-copy {
+    order: 1;
+  }
+  #wish {
+    gap: 15px;
+  }
+  #wish .link {
+    margin-top: 16px;
+    font-size: 13px;
+  }
+  #gift {
+    min-height: 95svh;
+    gap: 3vh;
+    position: relative;
+    padding-top: 100px;
+    padding-bottom: 138px;
+  }
+  #gift:before {
+    opacity: 0.085;
+  }
+  .gift-copy {
+    position: static;
+  }
+  #unwrap,
+  #skip-open {
+    position: absolute;
+    bottom: 9svh;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+  }
+  #skip-open {
+    bottom: 2svh;
+  }
+  .present {
+    width: min(77vw, 39svh);
+  }
+  #gift .present {
+    pointer-events: none;
+  }
+  #finale {
+    background: #0b192b;
+    min-height: 105svh;
+    padding: 44svh 6vw 115px;
+  }
+  #finale:before {
+    background: linear-gradient(180deg, #07112433, transparent 18%, #0b192b99 32%, #0b192bf5 56%, #0b192b);
+  }
+  #finale .vista img {
+    object-position: 91% 40%;
+  }
+  .last .script {
+    font-size: clamp(54px, 15vw, 88px);
+  }
+  .last h2 {
+    font-size: clamp(32px, 8.4vw, 56px);
+  }
+  .actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 12px;
+    margin-top: 1.6em;
+    line-height: 1.5;
+  }
+  .actions button {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .actions svg {
+    width: 16px;
+  }
+  footer {
+    bottom: 14px;
+    text-align: left;
+    gap: 12px;
+  }
+  footer a {
+    white-space: nowrap;
+  }
+  footer span {
+    max-width: 54%;
+    font-size: 10px;
+  }
+  .paper {
+    padding: 42px 8%;
+  }
+  #wish-dialog {
+    padding: 45px 24px 20px;
+  }
+  #wish-form > div {
+    gap: 18px;
+  }
+}
+@media (max-height: 690px) and (max-width: 600px) {
+  #home {
+    padding-top: 32svh;
+    padding-bottom: 76px;
+  }
+  .hero-intro {
+    font-size: 12px;
+  }
+  .year {
+    margin-bottom: 6px;
+  }
+  .primary {
+    margin-top: 15px;
+  }
+  .handwriting {
+    font-size: 15vw;
+  }
+  .date {
+    font-size: 8px;
+  }
+  .begin {
+    gap: 4px;
+  }
+}
+@media (max-height: 620px) and (orientation: landscape) and (min-width: 700px) {
+  :root {
+    --head: 56px;
+  }
+  .hero-copy {
+    margin-block: 0;
+  }
+  .hero-intro {
+    font-size: 12px;
+    line-height: 1.52;
+  }
+  .year {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .handwriting {
+    font-size: 12vh;
+  }
+  .caps {
+    font-size: 8.3vh;
+  }
+  .primary {
+    min-height: 45px;
+    margin-top: 13px;
+  }
+  #home {
+    padding-block: 63px;
+  }
+  .footnote {
+    bottom: 4px;
+  }
+  .wish-tree {
+    width: 41vw;
+  }
+  .present {
+    width: 36vw;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+html.quiet *,
+html.quiet *:before,
+html.quiet *:after,
+html.paused * {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
+[data-motion-text] .word {
+  display: inline-block;
+}
+.album-note {
+  max-width: 36em;
+  text-wrap: balance;
+}
+body {
+  --ribbon: url('/assets/decorations/ribbon.svg');
+  --gift-back: url('/assets/images/small-christmas-gift.webp');
+  --paper-back: url('/assets/images/small-love-letter.webp');
+}
+.pine {
+  position: absolute;
+  inset: auto auto -2% -3%;
+  width: min(15vw, 275px);
+  opacity: 0.35;
+  transform: rotate(-20deg);
+  pointer-events: none;
+  z-index: -1;
+  mask-image: linear-gradient(to top right, black, transparent 68%);
+}
+@media (max-width: 760px) {
+  #home .vista {
+    height: 88%;
+    top: 19px;
+    mask-image: linear-gradient(transparent, black 6%, black 53%, transparent 99%);
+  }
+  #home .vista img {
+    object-position: 86% 50%;
+  }
+}
+@media (min-width: 761px) {
+  #home .vista img {
+    object-position: 72% 42%;
+  }
+}
+@media (max-aspect-ratio: 9/10) and (min-width: 761px) {
+  #home .vista img {
+    object-position: 90% 50%;
+  }
+}
+
+#gift .unavailable {
+  background: var(--gift-back) center / cover;
+  mask-image: radial-gradient(black 48%, transparent 72%);
+}
+.unavailable .box {
+  display: none;
+}
+#home .lights {
+  animation: warm 5.1s ease-in-out infinite;
+}
+main > section:focus {
+  outline: none;
+}
+html.lenis.lenis-stopped:has(dialog[open]) {
+  overflow: clip;
+}
+#memories .print:focus-visible {
+  outline-color: #7c1b2d;
+}
+#music[hidden] {
+  display: none;
+}
+@media (max-width: 365px) {
+  .brand {
+    font-size: 18px;
+    gap: 3px;
+  }
+  .brand img {
+    width: 24px;
+  }
+  .controls {
+    gap: 0;
+  }
+  .primary {
+    gap: 9px;
+    padding-inline: 16px;
+  }
+}
+#letter,
+.paper {
+  overflow-wrap: break-word;
+}
+#letter .dear {
+  line-height: 1.5;
+}
+#tools #mute {
+  justify-content: center;
+}
+@media (min-width: 760px) {
+  .hero-intro p + p {
+    max-width: 28em;
+  }
+}
+
+#gift .envelope {
+  background: linear-gradient(25deg, #e8c58f, #fff0d1);
+}
+.envelope .flap {
+  background: linear-gradient(#f5dbaf, #dbb57c);
+}
+.note {
+  align-content: center;
+  text-align: center;
+}
+.note small {
+  font: italic 500 clamp(9px, 1.03vw, 17px) var(--serif);
+  padding-inline: 6%;
+}
+#memories .print[hidden] {
+  display: none !important;
+}
+#skip-open {
+  position: absolute;
+  white-space: nowrap;
+}
+#tools {
+  max-height: calc(100svh - var(--head) - 12px);
+  overflow: auto;
+}
+#star,
+#music {
+  min-height: 44px;
+  min-width: 44px;
+}
+.scenes figure:first-child img {
+  object-position: 86% 50%;
+}
+#gift .present {
+  cursor: pointer;
+  pointer-events: auto;
+}
+@media (max-width: 760px) {
+  .pine {
+    display: none;
+  }
+  .album-note {
+    max-width: 330px;
+  }
+  #gift .gift-copy {
+    pointer-events: none;
+  }
+  #gift .gift-copy button {
+    pointer-events: auto;
+  }
+}
+@media (min-width: 981px) and (max-height: 800px) {
+  .symbols-pin.pinned {
+    padding-block: calc(var(--head) + 2vh) 3vh;
+  }
+  .pinned .strip article img {
+    height: 27vh;
+  }
+  .pinned .strip-progress {
+    margin-top: 3vh;
+  }
+  .magic-pin.pinned {
+    padding-block: calc(var(--head) + 1vh) 3vh;
+  }
+}
+@media (min-width: 981px) {
+  .magic-pin.pinned,
+  .symbols-pin.pinned {
+    height: 100vh;
+  }
+}
