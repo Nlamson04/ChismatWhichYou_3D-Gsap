@@ -1,6 +1,6 @@
 # Christmas with You 2026 · Giáng sinh có em
 
-Món quà Giáng sinh dành riêng cho **Lê Hoài Anh**. Trang mở đầu ở ngôi làng tuyết, đi qua những biểu tượng Giáng sinh, góc lò sưởi, album 16 ảnh, cây điều ước và hộp quà. Lá thư nằm bên trong hộp. Cuối hành trình có một tấm thiệp có thể lưu về máy.
+Món quà Giáng sinh dành riêng cho **Người Thương**. Trang mở đầu ở ngôi làng tuyết, đi qua những biểu tượng Giáng sinh, góc lò sưởi, album 16 ảnh, cây điều ước và hộp quà. Lá thư nằm bên trong hộp. Cuối hành trình có một tấm thiệp có thể lưu về máy.
 
 [Prompt tổng hợp](PROMPT.md) · [Bản đồ 3D](WORLD_BIBLE.md) · [Kiểm tra và bằng chứng](QA_REPORT.md)
 
